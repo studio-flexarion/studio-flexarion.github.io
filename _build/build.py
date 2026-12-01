@@ -17,19 +17,18 @@ from pathlib import Path
 SITE = "https://studio-flexarion.github.io"
 EMAIL = "flexarioncontact@gmail.com"
 ROOT = Path(__file__).resolve().parent.parent
-TODAY = date.today().isoformat()
 
 # Renseignez l'URL d'un réseau dès que le compte existe : il apparaîtra sur le site
 # et dans les données structurées (sameAs).
 SOCIALS = [
     ("Instagram", "https://www.instagram.com/studio.flexarion/"), ("TikTok", "https://www.tiktok.com/@studio.flexarion"), ("X / Twitter", ""), ("YouTube", ""),
-    ("Discord", ""), ("itch.io", ""), ("LinkedIn", ""),
+    ("GitHub", "https://github.com/studio-flexarion"), ("Discord", ""), ("itch.io", ""), ("LinkedIn", ""),
 ]
 
 
 def lecteur(pre=""):
     return (f'<video class="video-verticale" controls playsinline preload="none" '
-            f'poster="{pre}assets/img/flexarion-bande-annonce-miniature.jpg" width="1080" height="1920">'
+            f'poster="{pre}assets/img/flexarion-bande-annonce-miniature.webp" width="1080" height="1920">'
             f'<source src="{pre}assets/video/flexarion-ronin-of-the-black-sun-bande-annonce.mp4" type="video/mp4">'
             f'Bande-annonce de Ronin of the Black Sun, par le studio Flexarion.</video>')
 
@@ -266,11 +265,12 @@ def fr_date(iso):
     return f"{d.day} {MOIS[d.month - 1]} {d.year}"
 
 
+def chemin_public(p):
+    return "/" + p.removesuffix("index.html")
+
+
 def url(p=""):
-    # Adresse officielle : « devlog/ » plutôt que « devlog/index.html » (c'est celle que Google a retenue)
-    if p.endswith("index.html"):
-        p = p[: -len("index.html")]
-    return f"{SITE}/{p}"
+    return SITE + chemin_public(p)
 
 
 def socials():
@@ -328,8 +328,8 @@ def fil(items):
         {"@type": "ListItem", "position": i + 1, "name": n, "item": url(p)} for i, (n, p) in enumerate(items)]}
 
 
-def ariane(items, pre):
-    lis = [f'<li><a href="{pre}{p or "index.html"}">{escape(n)}</a></li>' for n, p in items[:-1]]
+def ariane(items):
+    lis = [f'<li><a href="{chemin_public(p)}">{escape(n)}</a></li>' for n, p in items[:-1]]
     lis.append(f'<li aria-current="page">{escape(items[-1][0])}</li>')
     return f'<nav class="ariane revele" aria-label="Fil d\'Ariane"><ol>{"".join(lis)}</ol></nav>'
 
@@ -355,10 +355,10 @@ def page(chemin, titre, description, corps, schemas, *, og="assets/img/og-flexar
     pre = "../" * chemin.count("/")
     courant = ' aria-current="page"'
     nav = "".join(
-        f'<li><a href="{pre}{p}"{courant if (p == chemin or (p.startswith("devlog") and chemin.startswith("devlog"))) else ""}>{lbl}</a></li>'
+        f'<li><a href="{chemin_public(p)}"{courant if (p == chemin or (p.startswith("devlog") and chemin.startswith("devlog"))) else ""}>{lbl}</a></li>'
         for p, lbl in NAV)
     reseaux = "".join(f'<li><a href="{escape(u)}" rel="me noopener" target="_blank">{escape(n)}</a></li>' for n, u in socials())
-    canon = url("" if chemin == "index.html" else chemin)
+    canon = url(chemin)
     og_alt = og_alt or "Ronin of the Black Sun, le souls-like de science-fiction du studio Flexarion"
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -403,7 +403,7 @@ def page(chemin, titre, description, corps, schemas, *, og="assets/img/og-flexar
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <header class="entete">
   <div class="container entete__in">
-    <a class="marque" href="{pre}index.html" aria-label="Flexarion, retour à l'accueil">
+    <a class="marque" href="/" aria-label="Flexarion, retour à l'accueil">
       <img src="{pre}assets/img/flexarion-logo.svg" alt="" width="40" height="40"><span>FLEXARION</span>
     </a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><b class="sr-only">Menu</b></button>
@@ -417,12 +417,12 @@ def page(chemin, titre, description, corps, schemas, *, og="assets/img/og-flexar
   <div class="container">
     <div class="pied__grille">
       <div>
-        <a class="marque" href="{pre}index.html"><img src="{pre}assets/img/flexarion-logo.svg" alt="" width="40" height="40"><span>FLEXARION</span></a>
+        <a class="marque" href="/"><img src="{pre}assets/img/flexarion-logo.svg" alt="" width="40" height="40"><span>FLEXARION</span></a>
         <p style="margin-top:18px"><strong>Flexarion</strong> est un studio de jeux vidéo indépendant de science-fiction, installé à Aix-en-Provence. Il développe Ronin of the Black Sun, un souls-like où l'on incarne un ronin dans l'espace.</p>
       </div>
       <nav aria-label="Plan du site">
         <h2>Explorer</h2>
-        <ul><li><a href="{pre}jeu.html">Ronin of the Black Sun</a></li><li><a href="{pre}studio.html">Le studio</a></li><li><a href="{pre}devlog/index.html">Devlog</a></li><li><a href="{pre}contact.html">Contact &amp; presse</a></li></ul>
+        <ul><li><a href="{pre}jeu.html">Ronin of the Black Sun</a></li><li><a href="{pre}studio.html">Le studio</a></li><li><a href="/devlog/">Devlog</a></li><li><a href="{pre}contact.html">Contact &amp; presse</a></li></ul>
       </nav>
       <nav aria-label="Le jeu">
         <h2>Le jeu</h2>
@@ -486,7 +486,7 @@ def accueil():
         ("Quand sortira Ronin of the Black Sun ?", "Une démo jouable est prévue au printemps 2027, suivie d'un accès anticipé sur PC (Windows, Steam Deck visé) à la fin de l'année 2027."),
         ("Comment est née l'idée de Ronin of the Black Sun ?", "L'idée est née d'un projet de groupe à l'IUT d'Aix-en-Provence, où les quatre fondateurs de Flexarion étudiaient l'informatique. Un croquis à l'encre, un ronin face à un soleil éclipsé, est devenu le point de départ du jeu. <a href=\"devlog/un-ronin-dans-l-espace-souls-like-science-fiction.html\">Lire le premier devlog</a>."),
         ("D'où vient le nom Flexarion ?", "« Flex » vient du latin <em>flectere</em>, fléchir : comme l'acier d'un katana, replié des dizaines de fois, qui plie sans rompre. « Arion » est le poète grec sauvé des flots par un dauphin charmé par son chant. <a href=\"studio.html\">Lire l'histoire du studio</a>."),
-        ("Comment suivre le développement de Flexarion ?", "L'équipe publie chaque mois un devlog sur les coulisses du jeu. Vous pouvez aussi vous abonner au flux RSS ou écrire au studio pour rejoindre les playtests. <a href=\"devlog/index.html\">Lire le devlog</a>."),
+        ("Comment suivre le développement de Flexarion ?", "L'équipe publie chaque mois un devlog sur les coulisses du jeu. Vous pouvez aussi vous abonner au flux RSS ou écrire au studio pour rejoindre les playtests. <a href=\"/devlog/\">Lire le devlog</a>."),
     ]
     faq_html, faq_ld = faq_bloc(faq, "#faq")
     site_ld = {"@type": "WebSite", "@id": url("#site"), "url": url(), "name": "Flexarion", "alternateName": ["Studio Flexarion", "Flexarion Studio", "Flexarion — Ronin of the Black Sun"], "inLanguage": "fr-FR", "publisher": {"@id": ORG_ID}}
@@ -503,7 +503,7 @@ def accueil():
       <p class="chapeau entree" style="--delai:1.1s">Le Soleil Noir s'est éteint. Le Shogun a fait de sa lumière une arme. Vous êtes Kaïen, dernier samouraï du clan Hoshino, ramené à la vie trois siècles trop tard pour sauver les vôtres, mais juste à temps pour les venger.</p>
       <div class="actions entree" style="--delai:1.3s">
         <a class="btn btn--plein" href="jeu.html">Découvrir le jeu <span class="fleche" aria-hidden="true">→</span></a>
-        <a class="btn" href="devlog/index.html">Lire le devlog</a>
+        <a class="btn" href="/devlog/">Lire le devlog</a>
       </div>
     </div>
   </div>
@@ -677,7 +677,7 @@ def jeu():
   <div class="lueur" aria-hidden="true"></div>
   <p class="heros__kanji" aria-hidden="true">浪人の道</p>
   <div class="container">
-    {ariane(crumbs, "")}
+    {ariane(crumbs)}
     <p class="heros__sur entree">Le jeu · Action-RPG · Science-fiction</p>
     <h1 id="titre"><span class="titre-jeu"><span class="titre-lettres">RONIN</span><span class="titre-lettres titre-jeu__suite">OF THE BLACK SUN</span></span><span class="sous-titre entree" style="--delai:.9s">Un souls-like de samouraï dans l'espace, par le studio Flexarion</span></h1>
     <p class="chapeau entree" style="--delai:1.1s">Incarnez Kaïen, ronin ressuscité, et tranchez votre chemin à travers les Sept Shiro du Shogunat de Kurogane pour libérer la lumière du Soleil Noir.</p>
@@ -813,7 +813,7 @@ def jeu():
   <div class="container"><div class="appel revele">
     <h2>Suivez la voie du ronin</h2>
     <p>Chaque mois, l'équipe de Flexarion raconte les coulisses du jeu. Et les inscriptions au prochain playtest sont ouvertes.</p>
-    <div class="actions"><a class="btn btn--plein" href="devlog/index.html">Lire le devlog <span class="fleche" aria-hidden="true">→</span></a><a class="btn" href="contact.html">Rejoindre le playtest</a></div>
+    <div class="actions"><a class="btn btn--plein" href="/devlog/">Lire le devlog <span class="fleche" aria-hidden="true">→</span></a><a class="btn" href="contact.html">Rejoindre le playtest</a></div>
   </div></div>
 </section>'''
     return page("jeu.html",
@@ -842,7 +842,7 @@ def studio():
 <section class="heros-page" aria-labelledby="titre">
   <span class="heros-page__kanji" aria-hidden="true">道場</span>
   <div class="container">
-    {ariane(crumbs, "")}
+    {ariane(crumbs)}
     <p class="heros__sur revele">Studio indépendant · fondé en 2023 · Aix-en-Provence</p>
     <h1 class="revele" id="titre">Le studio Flexarion : des jeux de science-fiction forgés à Aix-en-Provence</h1>
     <p class="chapeau revele">Quatre développeurs, un ancien atelier d'imprimeur près du cours Mirabeau et une conviction : on peut raconter les étoiles, et les samouraïs, depuis la Provence.</p>
@@ -951,7 +951,7 @@ def devlog_index():
 <section class="heros-page" aria-labelledby="titre">
   <span class="heros-page__kanji" aria-hidden="true">日誌</span>
   <div class="container">
-    {ariane(crumbs, "../")}
+    {ariane(crumbs)}
     <p class="heros__sur revele">Journal de développement</p>
     <h1 class="revele" id="titre">Le devlog de Flexarion</h1>
     <p class="chapeau revele">Combat, direction artistique, univers : chaque mois, l'équipe du studio raconte la fabrication de son souls-like de science-fiction, sans filtre.</p>
@@ -998,7 +998,7 @@ def billet(p, i):
   <header class="heros-page" style="padding-bottom:50px">
     <span class="heros-page__kanji" aria-hidden="true">{p["sceau"]}</span>
     <div class="container--etroit">
-      {ariane(crumbs, "../")}
+      {ariane(crumbs)}
       <p class="meta revele"><span>Devlog {p["num"]}</span><span>{tags}</span></p>
       <h1 class="revele" style="font-size:clamp(1.9rem,4.4vw,3.1rem)">Devlog {p["num"]} — {escape(p["titre"])}</h1>
       <p class="chapeau revele">{escape(p["chapo"])}</p>
@@ -1017,7 +1017,7 @@ def billet(p, i):
   <div class="container"><div class="appel revele">
     <h2>Envie de prendre la lame ?</h2>
     <p>Les inscriptions au prochain playtest de Ronin of the Black Sun sont ouvertes. Écrivez-nous, nous vous gardons une place.</p>
-    <div class="actions"><a class="btn btn--plein" href="../contact.html">Rejoindre le playtest <span class="fleche" aria-hidden="true">→</span></a><a class="btn" href="index.html">Tous les devlogs</a></div>
+    <div class="actions"><a class="btn btn--plein" href="../contact.html">Rejoindre le playtest <span class="fleche" aria-hidden="true">→</span></a><a class="btn" href="/devlog/">Tous les devlogs</a></div>
   </div></div>
 </section>'''
     return page(f"devlog/{p['slug']}.html", p["title"] + " | Flexarion", p["description"], corps,
@@ -1046,7 +1046,7 @@ def contact():
 <section class="heros-page" aria-labelledby="titre">
   <span class="heros-page__kanji" aria-hidden="true">文</span>
   <div class="container">
-    {ariane(crumbs, "")}
+    {ariane(crumbs)}
     <p class="heros__sur revele">Contact &amp; presse</p>
     <h1 class="revele" id="titre">Contacter le studio Flexarion</h1>
     <p class="chapeau revele">Presse, créateurs de contenu, festivals, partenaires ou joueurs : l'équipe lit et répond elle-même à tous les messages, en français ou en anglais.</p>
@@ -1104,7 +1104,7 @@ def mentions():
     crumbs = [("Accueil", ""), ("Mentions légales", "mentions-legales.html")]
     corps = f'''
 <section class="heros-page" aria-labelledby="titre"><div class="container--etroit">
-  {ariane(crumbs, "")}<h1 class="revele" id="titre">Mentions légales</h1></div></section>
+  {ariane(crumbs)}<h1 class="revele" id="titre">Mentions légales</h1></div></section>
 <section class="section"><div class="container--etroit prose">
   <h2>Éditeur du site</h2>
   <p>Site conçu, rédigé et développé par <strong>Jean Damez, Wanis Said Boutabouzi, Rayan Keokham et Aymen El Mestari</strong>, étudiants en BUT Informatique à l'IUT d'Aix-Marseille, site d'Aix-en-Provence, dans le cadre d'un projet pédagogique de communication et de webmarketing.</p>
@@ -1230,12 +1230,16 @@ def main():
     for src, cible in REDIRECTIONS.items():
         ecrire(src, redirection(cible))
 
-    pages = [("", "1.0", TODAY), ("jeu.html", "0.9", TODAY), ("studio.html", "0.8", TODAY),
-             ("devlog/index.html", "0.8", POSTS[0]["date"]), ("contact.html", "0.6", TODAY)]
+    pages = [("", "1.0", None), ("jeu.html", "0.9", None), ("studio.html", "0.8", None),
+             ("devlog/index.html", "0.8", max(p.get("maj", p["date"]) for p in POSTS)), ("contact.html", "0.6", None)]
     pages += [(f"devlog/{p['slug']}.html", "0.7", p.get("maj", p["date"])) for p in POSTS]
-    pages += [("mentions-legales.html", "0.2", TODAY)]
+    pages += [("mentions-legales.html", "0.2", None)]
+    def sitemap_entry(path, priority, modified):
+        lastmod = f"<lastmod>{modified}</lastmod>" if modified else ""
+        return f"  <url><loc>{url(path)}</loc>{lastmod}<priority>{priority}</priority></url>\n"
+
     ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + "".join(f"  <url><loc>{url(p)}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n" for p, pr, d in pages)
+           + "".join(sitemap_entry(*entry) for entry in pages)
            + "</urlset>\n")
     # Version texte du sitemap (une URL par ligne), acceptée par Google en secours
     ecrire("sitemap.txt", "".join(url(p) + "\n" for p, _, _ in pages))

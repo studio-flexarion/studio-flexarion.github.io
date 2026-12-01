@@ -1,27 +1,53 @@
-#!/usr/bin/env python3
-"""
-Prévient Bing, Yandex, Seznam… (protocole IndexNow) que les pages du site ont changé.
-
-    python3 _build/indexnow.py
-
-À lancer après chaque « git push », une fois le site en ligne (1 à 2 minutes).
-La clé est dans _build/indexnow.key, et le fichier <clé>.txt à la racine du site la prouve.
-"""
+"""Signale à IndexNow les pages publiées. Avec --since, limite l'envoi aux changements."""
+import argparse
 import json
+import subprocess
 import urllib.request
 from pathlib import Path
+from urllib.parse import urlsplit
 
-RACINE = Path(__file__).resolve().parent.parent
-CLE = (RACINE / "_build" / "indexnow.key").read_text().strip()
-URLS = [l.strip() for l in (RACINE / "sitemap.txt").read_text().splitlines() if l.strip()]
-DONNEES = json.dumps({"host": "studio-flexarion.github.io", "key": CLE,
-                      "keyLocation": f"https://studio-flexarion.github.io/{CLE}.txt", "urlList": URLS}).encode()
 
-for api in ["https://api.indexnow.org/indexnow", "https://www.bing.com/indexnow"]:
-    req = urllib.request.Request(api, data=DONNEES, method="POST",
-                                 headers={"Content-Type": "application/json; charset=utf-8"})
-    try:
-        print(api, "→", urllib.request.urlopen(req, timeout=30).status)
-    except Exception as e:
-        print(api, "→ erreur :", e)
-print(len(URLS), "pages signalées")
+ROOT = Path(__file__).resolve().parent.parent
+HOST = "studio-flexarion.github.io"
+
+
+def published_urls(since):
+    current = set((ROOT / "sitemap.txt").read_text(encoding="utf-8").splitlines())
+    if not since:
+        return sorted(current)
+    previous = set(subprocess.check_output(
+        ["git", "show", f"{since}:sitemap.txt"], cwd=ROOT, encoding="utf-8"
+    ).splitlines())
+    changed = set(subprocess.check_output(
+        ["git", "diff", "--name-only", "--no-renames", "-z", since, "HEAD", "--", "*.html"],
+        cwd=ROOT, encoding="utf-8"
+    ).split("\0"))
+    urls = current ^ previous
+    for url in current & previous:
+        path = urlsplit(url).path.lstrip("/")
+        if not path or path.endswith("/"):
+            path += "index.html"
+        if path in changed:
+            urls.add(url)
+    return sorted(urls)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--since", help="Commit du déploiement précédent")
+    parser.add_argument("--dry-run", action="store_true", help="Afficher les URL sans les envoyer")
+    args = parser.parse_args()
+    urls = published_urls(args.since)
+    if args.dry_run or not urls:
+        print(f"{len(urls)} URL à signaler", *urls, sep="\n")
+        return
+    key = (ROOT / "_build/indexnow.key").read_text().strip()
+    payload = {"host": HOST, "key": key, "keyLocation": f"https://{HOST}/{key}.txt", "urlList": urls}
+    request = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(payload).encode(),
+                                     headers={"Content-Type": "application/json; charset=utf-8"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        print(f"IndexNow a reçu {len(urls)} URL (HTTP {response.status}).")
+
+
+if __name__ == "__main__":
+    main()

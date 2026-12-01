@@ -27,7 +27,7 @@ python3 _build/build.py
 
 Puis `git add -A && git commit -m "…" && git push`. Le site est en ligne 1 à 2 minutes plus tard.
 
-Ensuite, pour prévenir Bing immédiatement (IndexNow) : `python3 _build/indexnow.py`. Pour Google, demandez l'indexation des pages modifiées dans Search Console (Inspection de l'URL).
+Après une publication réussie sur GitHub Pages, GitHub Actions signale à IndexNow les pages du sitemap ajoutées, modifiées ou supprimées depuis le déploiement précédent. Pour vérifier la liste localement, exécutez `python3 _build/indexnow.py --since <commit-précédent> --dry-run`. Pour Google, utilisez l’inspection de l’URL dans Search Console.
 
 - **Ajouter un devlog** : ajoutez une entrée **en tête** de la liste `POSTS` dans `_build/build.py`. Le sitemap, le flux RSS, l'accueil et la navigation se mettent à jour seuls. Pensez ensuite à créer l'image de partage `assets/img/og-devlog-NN.png`, et à demander l'indexation de la nouvelle page dans Search Console.
 - **Ajouter un réseau social** : renseignez son URL dans `SOCIALS`. Il apparaîtra dans le pied de page, la page contact et les données structurées.
