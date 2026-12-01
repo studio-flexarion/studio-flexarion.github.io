@@ -1,7 +1,7 @@
 https://studio-flexarion.github.io/
 https://studio-flexarion.github.io/jeu.html
 https://studio-flexarion.github.io/studio.html
-https://studio-flexarion.github.io/devlog/index.html
+https://studio-flexarion.github.io/devlog/
 https://studio-flexarion.github.io/contact.html
 https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html
 https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html

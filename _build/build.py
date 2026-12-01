@@ -267,6 +267,9 @@ def fr_date(iso):
 
 
 def url(p=""):
+    # Adresse officielle : « devlog/ » plutôt que « devlog/index.html » (c'est celle que Google a retenue)
+    if p.endswith("index.html"):
+        p = p[: -len("index.html")]
     return f"{SITE}/{p}"
 
 

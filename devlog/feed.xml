@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Devlog Flexarion</title>
-  <link>https://studio-flexarion.github.io/devlog/index.html</link>
+  <link>https://studio-flexarion.github.io/devlog/</link>
   <atom:link href="https://studio-flexarion.github.io/devlog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Le journal de développement de Ronin of the Black Sun, souls-like de science-fiction du studio Flexarion (Aix-en-Provence).</description>
   <language>fr-FR</language>
