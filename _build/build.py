@@ -370,6 +370,8 @@ def page(chemin, titre, description, corps, schemas, *, og="assets/img/og-flexar
 <meta name="author" content="Flexarion">
 <meta name="theme-color" content="#08070b">
 <meta property="og:site_name" content="Flexarion">
+<meta name="application-name" content="Flexarion">
+<meta name="apple-mobile-web-app-title" content="Flexarion">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="{type_og}">
 <meta property="og:title" content="{escape(titre)}">
@@ -485,7 +487,7 @@ def accueil():
         ("Comment suivre le développement de Flexarion ?", "L'équipe publie chaque mois un devlog sur les coulisses du jeu. Vous pouvez aussi vous abonner au flux RSS ou écrire au studio pour rejoindre les playtests. <a href=\"devlog/index.html\">Lire le devlog</a>."),
     ]
     faq_html, faq_ld = faq_bloc(faq, "#faq")
-    site_ld = {"@type": "WebSite", "@id": url("#site"), "url": url(), "name": "Flexarion", "inLanguage": "fr-FR", "publisher": {"@id": ORG_ID}}
+    site_ld = {"@type": "WebSite", "@id": url("#site"), "url": url(), "name": "Flexarion", "alternateName": ["Studio Flexarion", "Flexarion Studio", "Flexarion — Ronin of the Black Sun"], "inLanguage": "fr-FR", "publisher": {"@id": ORG_ID}}
     corps = f'''
 <section class="heros" aria-labelledby="titre">
   <div class="heros__fond" aria-hidden="true"><img src="assets/img/flexarion-ronin-soleil-noir.svg" alt="" width="1600" height="900" fetchpriority="high"></div>
