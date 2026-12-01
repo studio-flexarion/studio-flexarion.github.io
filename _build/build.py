@@ -61,6 +61,50 @@ DAIMYOS = [
 
 POSTS = [
     {
+        "slug": "souls-like-c-est-quoi",
+        "num": "05", "date": "2026-12-01",
+        "titre": "C'est quoi un souls-like ? Le nôtre, expliqué",
+        "title": "C'est quoi un souls-like ? · Devlog 05",
+        "description": "Souls-like : définition, origines et règles du genre, et ce qui fait de Ronin of the Black Sun un souls-like français de samouraï dans l'espace.",
+        "chapo": "On nous demande souvent ce que veut dire « souls-like ». Voici la définition du genre, ses règles, et la façon dont Ronin of the Black Sun les applique, et les bouscule.",
+        "auteur": "Aymen El Mestari", "role": "Production, son & communication", "sceau": "魂",
+        "image": "flexarion-duel-apesanteur-katana.svg", "w": 1200, "h": 700,
+        "alt": "Deux samouraïs s'affrontent au katana en apesanteur au milieu de débris, tranchés par un arc de lumière",
+        "minutes": 6, "tags": ["Game design", "Souls-like"],
+        "corps": """
+<p><strong>Un souls-like est un jeu d'action exigeant où l'on progresse en mourant</strong> : chaque échec apprend quelque chose sur l'adversaire, et la victoire vient de la maîtrise, pas des statistiques. Le nom vient de <em>Demon's Souls</em> (2009) et de <em>Dark Souls</em> (2011), du studio japonais FromSoftware, qui ont fixé les règles du genre. <em>Ronin of the Black Sun</em>, notre jeu, est un souls-like français de science-fiction : on y incarne un ronin dans un shogunat spatial.</p>
+
+<h2>Les cinq règles d'un souls-like</h2>
+<div class="tableau"><table>
+  <thead><tr><th scope="col">Règle du genre</th><th scope="col">Dans Ronin of the Black Sun</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Des combats difficiles, qui se lisent</th><td>Chaque Daimyō a des attaques à observer, puis à parer au bon moment</td></tr>
+    <tr><th scope="row">Des points de repos qui font revenir les ennemis</th><td>Les Torii de lumière : on y reprend des forces, au prix du retour des ennemis</td></tr>
+    <tr><th scope="row">Une monnaie perdue à la mort, à récupérer</th><td>Les Cendres d'étoile restent là où vous êtes tombé</td></tr>
+    <tr><th scope="row">Une endurance à gérer</th><td>La posture : la vôtre et celle de l'adversaire, qu'il faut briser</td></tr>
+    <tr><th scope="row">Un monde raconté par fragments</th><td>Trois siècles d'histoire du Shogunat de Kurogane, à reconstituer</td></tr>
+  </tbody>
+  <caption>Les codes du souls-like et leur version dans Ronin of the Black Sun.</caption>
+</table></div>
+
+<h2>Souls-like et samouraïs : un mariage naturel</h2>
+<p>Le Japon féodal a déjà donné de grands souls-like, comme <em>Nioh</em> (Team Ninja, 2017) ou <em>Sekiro: Shadows Die Twice</em> (FromSoftware, 2019), qui a popularisé la barre de posture. Ce n'est pas un hasard : le duel au sabre, où un seul geste décide de tout, est exactement ce que le genre met en scène. Le ronin, samouraï sans maître qui se relève après la défaite, en est presque la définition.</p>
+
+<h2>Ce que notre souls-like change</h2>
+<ul>
+  <li><strong>L'espace</strong> : le genre se joue d'habitude au sol. Chez nous, les duels se poursuivent en apesanteur, au milieu des débris des châteaux orbitaux.</li>
+  <li><strong>La parade avant tout</strong> : la Contre-lune, notre parade parfaite, brise la posture adverse plus vite que n'importe quelle attaque. <a href="parade-posture-apesanteur-systeme-de-combat.html">Tout le système de combat est détaillé ici</a>.</li>
+  <li><strong>L'accessibilité</strong> : des options permettent d'ajuster la difficulté sans pénalité. Un souls-like doit être exigeant, pas fermé.</li>
+</ul>
+
+<h2>Un souls-like français, né à Aix-en-Provence</h2>
+<p><em>Ronin of the Black Sun</em> est développé par Flexarion, un studio de jeux vidéo indépendant de quatre personnes installé à Aix-en-Provence, né d'un projet à l'IUT d'Aix. Le jeu est écrit en français, puis traduit en anglais et en japonais. Une démo jouable est prévue au printemps 2027, avant un accès anticipé sur PC fin 2027.</p>
+
+<h2>Pour aller plus loin</h2>
+<p>Découvrez <a href="../jeu.html">l'univers et les mécaniques de Ronin of the Black Sun</a>, l'histoire de notre premier croquis dans <a href="un-ronin-dans-l-espace-souls-like-science-fiction.html">le devlog 01</a>, ou <a href="../studio.html">l'équipe du studio Flexarion</a>.</p>
+""",
+    },
+    {
         "slug": "bande-son-taiko-gong-shakuhachi",
         "num": "04", "date": "2026-12-01",
         "titre": "La bande-son du Soleil Noir : taiko, gong et shakuhachi",
@@ -395,7 +439,7 @@ def page(chemin, titre, description, corps, schemas, *, og="assets/img/og-flexar
 <link rel="alternate" type="application/rss+xml" title="Devlog Flexarion" href="{url('devlog/feed.xml')}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Shippori+Mincho:wght@800&amp;display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Shippori+Mincho:wght@800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Shippori+Mincho:wght@800&amp;display=swap"></noscript>
 <link rel="stylesheet" href="{pre}assets/css/style.css">
 <script>document.documentElement.classList.add("js")</script>
 {schemas}
@@ -493,7 +537,7 @@ def accueil():
     site_ld = {"@type": "WebSite", "@id": url("#site"), "url": url(), "name": "Flexarion", "alternateName": ["Studio Flexarion", "Flexarion Studio", "Flexarion — Ronin of the Black Sun"], "inLanguage": "fr-FR", "publisher": {"@id": ORG_ID}}
     corps = f'''
 <section class="heros" aria-labelledby="titre">
-  <div class="heros__fond" aria-hidden="true"><img src="assets/img/flexarion-ronin-soleil-noir.svg" alt="" width="1600" height="900" fetchpriority="high"></div>
+  <div class="heros__fond" aria-hidden="true"><img src="assets/img/flexarion-ronin-soleil-noir.webp" alt="" width="1600" height="900" fetchpriority="high"></div>
   <canvas class="braises" aria-hidden="true"></canvas>
   <div class="lueur" aria-hidden="true"></div>
   <p class="heros__kanji" aria-hidden="true">星を斬る浪人</p>
@@ -637,6 +681,8 @@ def jeu():
         ("Ronin of the Black Sun est-il un souls-like ?", "Oui. C'est un action-RPG exigeant : les combats demandent d'observer l'adversaire, de parer au bon moment et d'apprendre de ses morts. Des options d'accessibilité permettent d'ajuster la difficulté sans pénalité."),
         ("Sur quelles plateformes pourra-t-on jouer à Ronin of the Black Sun ?", "D'abord sur PC (Windows), avec la compatibilité Steam Deck en ligne de mire. Des versions consoles sont à l'étude pour la version 1.0."),
         ("Quand sortira Ronin of the Black Sun ?", "Une démo est prévue au printemps 2027, puis un accès anticipé sur PC à la fin de l'année 2027. Les dates précises seront annoncées dans le devlog."),
+        ("Ronin of the Black Sun est-il un jeu français ?", "Oui. C'est un jeu vidéo indépendant français, un souls-like de science-fiction développé à Aix-en-Provence par le studio Flexarion. Il est écrit en français, puis traduit en anglais et en japonais."),
+        ("Qu'est-ce qu'un souls-like ?", "Un souls-like est un jeu d'action exigeant, inspiré de la série Dark Souls, où l'on progresse en apprenant de ses morts : combats à lire, points de repos qui font revenir les ennemis, monnaie perdue à la mort. <a href=\"devlog/souls-like-c-est-quoi.html\">Notre devlog explique le genre et notre version</a>."),
         ("Combien de temps dure le jeu ?", "Comptez 25 à 35 heures pour terminer l'aventure principale, davantage pour vaincre les sept Daimyō et découvrir les trois fins."),
         ("Le jeu sera-t-il traduit en français ?", "Le jeu est développé en français. Les textes seront disponibles en français, en anglais et en japonais, avec un doublage japonais."),
     ]
@@ -673,7 +719,7 @@ def jeu():
         for i, (f, w, h, a, c) in enumerate(galerie))
     corps = f'''
 <section class="heros heros-page--image" aria-labelledby="titre">
-  <div class="heros__fond" aria-hidden="true"><img src="assets/img/flexarion-duel-apesanteur-katana.svg" alt="" width="1200" height="700" fetchpriority="high"></div>
+  <div class="heros__fond" aria-hidden="true"><img src="assets/img/flexarion-duel-apesanteur-katana.webp" alt="" width="1200" height="700" fetchpriority="high"></div>
   <canvas class="braises" aria-hidden="true"></canvas>
   <div class="lueur" aria-hidden="true"></div>
   <p class="heros__kanji" aria-hidden="true">浪人の道</p>

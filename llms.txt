@@ -48,6 +48,7 @@ Les Sept Daimyō du Vide (boss) :
 
 ## Devlog
 
+- [Devlog 05 — C'est quoi un souls-like ? Le nôtre, expliqué](https://studio-flexarion.github.io/devlog/souls-like-c-est-quoi.html) : On nous demande souvent ce que veut dire « souls-like ». Voici la définition du genre, ses règles, et la façon dont Ronin of the Black Sun les applique, et les bouscule.
 - [Devlog 04 — La bande-son du Soleil Noir : taiko, gong et shakuhachi](https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html) : Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.
 - [Devlog 03 — Direction artistique : l'encre, l'or et le vide](https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html) : Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
 - [Devlog 02 — Parade, posture et apesanteur : le système de combat](https://studio-flexarion.github.io/devlog/parade-posture-apesanteur-systeme-de-combat.html) : Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.

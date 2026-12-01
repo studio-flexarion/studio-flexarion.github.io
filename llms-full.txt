@@ -48,6 +48,7 @@ Les Sept Daimyō du Vide (boss) :
 
 ## Devlog
 
+- [Devlog 05 — C'est quoi un souls-like ? Le nôtre, expliqué](https://studio-flexarion.github.io/devlog/souls-like-c-est-quoi.html) : On nous demande souvent ce que veut dire « souls-like ». Voici la définition du genre, ses règles, et la façon dont Ronin of the Black Sun les applique, et les bouscule.
 - [Devlog 04 — La bande-son du Soleil Noir : taiko, gong et shakuhachi](https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html) : Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.
 - [Devlog 03 — Direction artistique : l'encre, l'or et le vide](https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html) : Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
 - [Devlog 02 — Parade, posture et apesanteur : le système de combat](https://studio-flexarion.github.io/devlog/parade-posture-apesanteur-systeme-de-combat.html) : Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.
@@ -158,6 +159,14 @@ Journal de développement
 
 ## Les derniers devlogs de Flexarion
 
+Devlog 051 décembre 2026
+
+### C'est quoi un souls-like ? Le nôtre, expliqué
+
+On nous demande souvent ce que veut dire « souls-like ». Voici la définition du genre, ses règles, et la façon dont Ronin of the Black Sun les applique, et les bouscule.
+
+Lire le devlog →
+
 Devlog 041 décembre 2026
 
 ### La bande-son du Soleil Noir : taiko, gong et shakuhachi
@@ -171,14 +180,6 @@ Devlog 0324 novembre 2026
 ### Direction artistique : l'encre, l'or et le vide
 
 Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
-
-Lire le devlog →
-
-Devlog 025 novembre 2026
-
-### Parade, posture et apesanteur : le système de combat
-
-Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.
 
 Lire le devlog →
 
@@ -460,6 +461,14 @@ D'abord sur PC (Windows), avec la compatibilité Steam Deck en ligne de mire. De
 
 Une démo est prévue au printemps 2027, puis un accès anticipé sur PC à la fin de l'année 2027. Les dates précises seront annoncées dans le devlog.
 
+### Ronin of the Black Sun est-il un jeu français ?
+
+Oui. C'est un jeu vidéo indépendant français, un souls-like de science-fiction développé à Aix-en-Provence par le studio Flexarion. Il est écrit en français, puis traduit en anglais et en japonais.
+
+### Qu'est-ce qu'un souls-like ?
+
+Un souls-like est un jeu d'action exigeant, inspiré de la série Dark Souls, où l'on progresse en apprenant de ses morts : combats à lire, points de repos qui font revenir les ennemis, monnaie perdue à la mort. Notre devlog explique le genre et notre version.
+
 ### Combien de temps dure le jeu ?
 
 Comptez 25 à 35 heures pour terminer l'aventure principale, davantage pour vaincre les sept Daimyō et découvrir les trois fins.
@@ -626,6 +635,14 @@ Journal de développement
 
 Combat, direction artistique, univers : chaque mois, l'équipe du studio raconte la fabrication de son souls-like de science-fiction, sans filtre.
 
+Devlog 051 décembre 2026
+
+## C'est quoi un souls-like ? Le nôtre, expliqué
+
+On nous demande souvent ce que veut dire « souls-like ». Voici la définition du genre, ses règles, et la façon dont Ronin of the Black Sun les applique, et les bouscule.
+
+Lire le devlog →
+
 Devlog 041 décembre 2026
 
 ## La bande-son du Soleil Noir : taiko, gong et shakuhachi
@@ -762,6 +779,84 @@ Né d'un projet étudiant à l'IUT d'Aix-en-Provence et fondé en 2023 par quatr
 
 ---
 
+## Page : https://studio-flexarion.github.io/devlog/souls-like-c-est-quoi.html
+
+- Accueil
+
+- Devlog
+
+- Devlog 05
+
+Devlog 05Game design · Souls-like
+
+# Devlog 05 — C'est quoi un souls-like ? Le nôtre, expliqué
+
+On nous demande souvent ce que veut dire « souls-like ». Voici la définition du genre, ses règles, et la façon dont Ronin of the Black Sun les applique, et les bouscule.
+
+Par Aymen El Mestari1 décembre 20266 min de lecture
+
+Un souls-like est un jeu d'action exigeant où l'on progresse en mourant : chaque échec apprend quelque chose sur l'adversaire, et la victoire vient de la maîtrise, pas des statistiques. Le nom vient de Demon's Souls (2009) et de Dark Souls (2011), du studio japonais FromSoftware, qui ont fixé les règles du genre. Ronin of the Black Sun, notre jeu, est un souls-like français de science-fiction : on y incarne un ronin dans un shogunat spatial.
+
+## Les cinq règles d'un souls-like
+
+Règle du genre
+
+Dans Ronin of the Black Sun
+
+Des combats difficiles, qui se lisent
+
+Chaque Daimyō a des attaques à observer, puis à parer au bon moment
+
+Des points de repos qui font revenir les ennemis
+
+Les Torii de lumière : on y reprend des forces, au prix du retour des ennemis
+
+Une monnaie perdue à la mort, à récupérer
+
+Les Cendres d'étoile restent là où vous êtes tombé
+
+Une endurance à gérer
+
+La posture : la vôtre et celle de l'adversaire, qu'il faut briser
+
+Un monde raconté par fragments
+
+Trois siècles d'histoire du Shogunat de Kurogane, à reconstituer
+
+Les codes du souls-like et leur version dans Ronin of the Black Sun.
+
+## Souls-like et samouraïs : un mariage naturel
+
+Le Japon féodal a déjà donné de grands souls-like, comme Nioh (Team Ninja, 2017) ou Sekiro: Shadows Die Twice (FromSoftware, 2019), qui a popularisé la barre de posture. Ce n'est pas un hasard : le duel au sabre, où un seul geste décide de tout, est exactement ce que le genre met en scène. Le ronin, samouraï sans maître qui se relève après la défaite, en est presque la définition.
+
+## Ce que notre souls-like change
+
+- L'espace : le genre se joue d'habitude au sol. Chez nous, les duels se poursuivent en apesanteur, au milieu des débris des châteaux orbitaux.
+
+- La parade avant tout : la Contre-lune, notre parade parfaite, brise la posture adverse plus vite que n'importe quelle attaque. Tout le système de combat est détaillé ici.
+
+- L'accessibilité : des options permettent d'ajuster la difficulté sans pénalité. Un souls-like doit être exigeant, pas fermé.
+
+## Un souls-like français, né à Aix-en-Provence
+
+Ronin of the Black Sun est développé par Flexarion, un studio de jeux vidéo indépendant de quatre personnes installé à Aix-en-Provence, né d'un projet à l'IUT d'Aix. Le jeu est écrit en français, puis traduit en anglais et en japonais. Une démo jouable est prévue au printemps 2027, avant un accès anticipé sur PC fin 2027.
+
+## Pour aller plus loin
+
+Découvrez l'univers et les mécaniques de Ronin of the Black Sun, l'histoire de notre premier croquis dans le devlog 01, ou l'équipe du studio Flexarion.
+
+Aymen El Mestari · Production, son & communication Membre de l'équipe Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence.
+
+← Devlog précédentLa bande-son du Soleil Noir : taiko, gong et shakuhachi
+
+## Envie de prendre la lame ?
+
+Les inscriptions au prochain playtest de Ronin of the Black Sun sont ouvertes. Écrivez-nous, nous vous gardons une place.
+
+Rejoindre le playtest Tous les devlogs
+
+---
+
 ## Page : https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html
 
 - Accueil
@@ -822,7 +917,7 @@ Dans le jeu, la musique réagira au combat : plus la posture d'un Daimyō est pr
 
 Aymen El Mestari · Production, son & communication Membre de l'équipe Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence.
 
-← Devlog précédentDirection artistique : l'encre, l'or et le vide
+← Devlog précédentDirection artistique : l'encre, l'or et le videDevlog suivant →C'est quoi un souls-like ? Le nôtre, expliqué
 
 ## Envie de prendre la lame ?
 

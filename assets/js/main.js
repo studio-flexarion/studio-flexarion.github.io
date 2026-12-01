@@ -34,8 +34,11 @@
   /* ---------- Titre lettre par lettre ---------- */
   document.querySelectorAll(".titre-lettres").forEach(function (el) {
     var texte = el.textContent;
-    el.setAttribute("aria-label", texte);
     el.textContent = "";
+    var lu = document.createElement("span"); // texte lu par les lecteurs d'écran, les lettres animées étant masquées
+    lu.className = "sr-only";
+    lu.textContent = texte;
+    el.appendChild(lu);
     Array.prototype.forEach.call(texte, function (c, i) {
       var s = document.createElement("span");
       s.className = "l";
