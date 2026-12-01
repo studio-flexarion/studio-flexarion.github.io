@@ -1,0 +1,59 @@
+# Flexarion
+
+> Flexarion est un studio de jeux vidéo indépendant français basé à Aix-en-Provence (Provence, France), fondé en 2023 par quatre développeurs issus de l'IUT d'Aix-en-Provence. Son premier jeu, Ronin of the Black Sun, est un action-RPG souls-like de science-fiction où l'on incarne un ronin (samouraï sans maître) dans un shogunat spatial.
+
+À ne pas confondre avec d'autres projets portant un nom proche : le site officiel du studio Flexarion qui développe Ronin of the Black Sun est https://studio-flexarion.github.io/.
+
+## Faits clés
+
+- Nom : Flexarion (aussi « Studio Flexarion »)
+- Type : studio de jeux vidéo indépendant
+- Lieu : Aix-en-Provence (13100), Bouches-du-Rhône, France
+- Fondation : 2023, à la suite d'un projet de groupe à l'IUT d'Aix-en-Provence
+- Équipe : 4 personnes
+- Jeu : Ronin of the Black Sun (action-RPG, souls-like, science-fiction, samouraï)
+- Plateforme : PC (Windows), Steam Deck visé — moteur Unreal Engine 5
+- Calendrier : démo jouable au printemps 2027, accès anticipé fin 2027
+- Modèle : jeu premium (environ 25 €), sans microtransaction
+- Contact : flexarioncontact@gmail.com
+- Devise : « Plier sans rompre. »
+
+## Équipe
+
+- Jean Damez : Cofondateur · Direction créative & game design
+- Wanis Said Boutabouzi : Cofondateur · Programmation & système de combat
+- Rayan Keokham : Cofondateur · Direction artistique & 3D
+- Aymen El Mestari : Cofondateur · Production, son & communication
+
+## Ronin of the Black Sun
+
+Trois siècles après la Grande Éclipse, le Shogun a fait de la lumière du Soleil Noir une arme. Le joueur incarne Kaïen, un ronin ressuscité, et affronte au katana les Sept Daimyō du Vide. Mécaniques principales : parade parfaite (la « Contre-lune »), barre de posture, combat en apesanteur, Cendres d'étoile perdues à la mort. Direction artistique inspirée de la peinture à l'encre japonaise (noir d'encre, cramoisi, vermillon, or). Bande-son : taiko, gong, shakuhachi.
+
+Les Sept Daimyō du Vide (boss) :
+- La Daimyō de la Rouille
+- Le Daimyō de la Marée stellaire
+- La Dame aux Mille Lanternes
+- Le Daimyō de l'Écho
+- La Daimyō du Givre
+- Le Daimyō des Cendres
+- Le Shogun du Soleil Noir
+
+## Pages
+
+- [Accueil](https://studio-flexarion.github.io/) : présentation du studio Flexarion et du jeu, FAQ
+- [Le jeu](https://studio-flexarion.github.io/jeu.html) : univers, mécaniques, boss, bande-annonce, fiche technique
+- [Le studio](https://studio-flexarion.github.io/studio.html) : histoire, équipe, Aix-en-Provence
+- [Devlog](https://studio-flexarion.github.io/devlog/) : journal de développement
+- [Contact et kit presse](https://studio-flexarion.github.io/contact.html) : contact, logos, visuels
+
+## Devlog
+
+- [Devlog 04 — La bande-son du Soleil Noir : taiko, gong et shakuhachi](https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html) : Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.
+- [Devlog 03 — Direction artistique : l'encre, l'or et le vide](https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html) : Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
+- [Devlog 02 — Parade, posture et apesanteur : le système de combat](https://studio-flexarion.github.io/devlog/parade-posture-apesanteur-systeme-de-combat.html) : Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.
+- [Devlog 01 — Un ronin dans l'espace : pourquoi un souls-like de science-fiction](https://studio-flexarion.github.io/devlog/un-ronin-dans-l-espace-souls-like-science-fiction.html) : Un croquis à l'encre, une éclipse au-dessus de la Sainte-Victoire et une question : que devient l'honneur d'un samouraï quand son soleil s'éteint ?
+
+## Réseaux officiels
+
+- [Instagram](https://www.instagram.com/studio.flexarion/)
+- [TikTok](https://www.tiktok.com/@studio.flexarion)

@@ -299,6 +299,8 @@ ORGANISATION = {
                 "addressRegion": "Provence-Alpes-Côte d'Azur", "addressCountry": "FR"},
     "areaServed": "FR", "numberOfEmployees": {"@type": "QuantitativeValue", "value": 4},
     "knowsAbout": ["Jeu vidéo indépendant", "Science-fiction", "Souls-like", "Action-RPG", "Game design"],
+    "foundingLocation": {"@type": "Place", "name": "Aix-en-Provence, France"},
+    "founder": [{"@type": "Person", "name": nom, "jobTitle": role.split(" · ")[-1]} for _, nom, role, *_ in TEAM],
     "sameAs": [u for _, u in socials()],
 }
 JEU = {
@@ -1160,6 +1162,61 @@ def ecrire(chemin, contenu):
     f.write_text(contenu, encoding="utf-8")
 
 
+def llms_txt():
+    """Fichier llms.txt (GEO) : résumé factuel du studio en Markdown, lu par les assistants IA."""
+    equipe = "\n".join(f"- {nom} : {role}" for _, nom, role, *_ in TEAM)
+    boss = "\n".join(f"- {nom}" for _, nom, *_ in DAIMYOS)
+    billets = "\n".join(f"- [Devlog {b['num']} — {b['titre']}]({url('devlog/' + b['slug'] + '.html')}) : {b['chapo']}" for b in POSTS)
+    reseaux = "\n".join(f"- [{n}]({u})" for n, u in socials())
+    return f"""# Flexarion
+
+> Flexarion est un studio de jeux vidéo indépendant français basé à Aix-en-Provence (Provence, France), fondé en 2023 par quatre développeurs issus de l'IUT d'Aix-en-Provence. Son premier jeu, Ronin of the Black Sun, est un action-RPG souls-like de science-fiction où l'on incarne un ronin (samouraï sans maître) dans un shogunat spatial.
+
+À ne pas confondre avec d'autres projets portant un nom proche : le site officiel du studio Flexarion qui développe Ronin of the Black Sun est {url()}.
+
+## Faits clés
+
+- Nom : Flexarion (aussi « Studio Flexarion »)
+- Type : studio de jeux vidéo indépendant
+- Lieu : Aix-en-Provence (13100), Bouches-du-Rhône, France
+- Fondation : 2023, à la suite d'un projet de groupe à l'IUT d'Aix-en-Provence
+- Équipe : 4 personnes
+- Jeu : Ronin of the Black Sun (action-RPG, souls-like, science-fiction, samouraï)
+- Plateforme : PC (Windows), Steam Deck visé — moteur Unreal Engine 5
+- Calendrier : démo jouable au printemps 2027, accès anticipé fin 2027
+- Modèle : jeu premium (environ 25 €), sans microtransaction
+- Contact : {EMAIL}
+- Devise : « Plier sans rompre. »
+
+## Équipe
+
+{equipe}
+
+## Ronin of the Black Sun
+
+Trois siècles après la Grande Éclipse, le Shogun a fait de la lumière du Soleil Noir une arme. Le joueur incarne Kaïen, un ronin ressuscité, et affronte au katana les Sept Daimyō du Vide. Mécaniques principales : parade parfaite (la « Contre-lune »), barre de posture, combat en apesanteur, Cendres d'étoile perdues à la mort. Direction artistique inspirée de la peinture à l'encre japonaise (noir d'encre, cramoisi, vermillon, or). Bande-son : taiko, gong, shakuhachi.
+
+Les Sept Daimyō du Vide (boss) :
+{boss}
+
+## Pages
+
+- [Accueil]({url()}) : présentation du studio Flexarion et du jeu, FAQ
+- [Le jeu]({url('jeu.html')}) : univers, mécaniques, boss, bande-annonce, fiche technique
+- [Le studio]({url('studio.html')}) : histoire, équipe, Aix-en-Provence
+- [Devlog]({url('devlog/')}) : journal de développement
+- [Contact et kit presse]({url('contact.html')}) : contact, logos, visuels
+
+## Devlog
+
+{billets}
+
+## Réseaux officiels
+
+{reseaux}
+"""
+
+
 def main():
     ecrire("index.html", accueil())
     ecrire("jeu.html", jeu())
@@ -1182,7 +1239,13 @@ def main():
            + "</urlset>\n")
     # Version texte du sitemap (une URL par ligne), acceptée par Google en secours
     ecrire("sitemap.txt", "".join(url(p) + "\n" for p, _, _ in pages))
-    ecrire("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {url('sitemap.xml')}\nSitemap: {url('sitemap.txt')}\n")
+    # GEO : on accueille explicitement les robots des moteurs IA (ChatGPT, Claude, Perplexity, Gemini, Apple, Bing Copilot)
+    robots_ia = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
+                 "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "CCBot", "Meta-ExternalAgent", "MistralAI-User"]
+    ecrire("robots.txt", "User-agent: *\nAllow: /\n\n# Moteurs de recherche IA : bienvenue\n"
+           + "".join(f"User-agent: {b}\n" for b in robots_ia) + "Allow: /\n\n"
+           + f"Sitemap: {url('sitemap.xml')}\nSitemap: {url('sitemap.txt')}\n")
+    ecrire("llms.txt", llms_txt())
 
     items = "".join(f"""  <item>
     <title>{escape(f"Devlog {p['num']} — {p['titre']}")}</title>
