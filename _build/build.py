@@ -9,6 +9,7 @@ du dépôt (servi par GitHub Pages). Le dossier _build/ n'est pas publié.
 Pour modifier un texte : changez-le ici, relancez la commande, puis poussez.
 """
 import json
+from html.parser import HTMLParser
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
 from html import escape
@@ -21,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # Renseignez l'URL d'un réseau dès que le compte existe : il apparaîtra sur le site
 # et dans les données structurées (sameAs).
 SOCIALS = [
-    ("Instagram", "https://www.instagram.com/studio.flexarion/"), ("TikTok", "https://www.tiktok.com/@studio.flexarion"), ("X / Twitter", ""), ("YouTube", ""),
+    ("Instagram", "https://www.instagram.com/studio.flexarion/"), ("TikTok", "https://www.tiktok.com/@studio.flexarion"), ("X / Twitter", ""), ("YouTube", "https://www.youtube.com/@FlexarionStudioFR"),
     ("GitHub", "https://github.com/studio-flexarion"), ("Discord", ""), ("itch.io", ""), ("LinkedIn", ""),
 ]
 
@@ -1214,7 +1215,73 @@ Les Sept Daimyō du Vide (boss) :
 ## Réseaux officiels
 
 {reseaux}
+
+## Version complète
+
+- [llms-full.txt]({url('llms-full.txt')}) : le texte intégral de toutes les pages du site, en un seul fichier Markdown
 """
+
+
+class _VersMarkdown(HTMLParser):
+    """Texte principal d'une page (<main>) en Markdown simple : titres, paragraphes, listes, citations."""
+    BLOCS = {"p", "li", "h1", "h2", "h3", "h4", "blockquote", "dt", "dd", "figcaption", "summary", "td", "th"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.dans_main = self.cache = 0
+        self.pile, self.lignes, self.courant = [], [], []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "main":
+            self.dans_main += 1
+        if not self.dans_main:
+            return
+        if tag in ("script", "style", "svg", "noscript") or a.get("aria-hidden") == "true" or "hidden" in a:
+            self.cache += 1
+            self.pile.append(("cache", tag))
+            return
+        if tag in self.BLOCS:
+            self._vider()
+            self.pile.append(("bloc", tag))
+        elif tag == "br":
+            self.courant.append(" ")
+
+    def handle_endtag(self, tag):
+        if tag == "main" and self.dans_main:
+            self._vider()
+            self.dans_main -= 1
+            return
+        if self.pile and self.pile[-1][1] == tag:
+            genre, _ = self.pile.pop()
+            if genre == "cache":
+                self.cache -= 1
+            else:
+                self._vider(tag)
+
+    def handle_data(self, data):
+        if self.dans_main and not self.cache:
+            self.courant.append(data)
+
+    def _vider(self, tag=None):
+        texte = " ".join("".join(self.courant).split())
+        self.courant = []
+        if not texte:
+            return
+        prefixe = {"h1": "# ", "h2": "## ", "h3": "### ", "h4": "#### ", "li": "- ", "blockquote": "> ", "dt": "**", "summary": "### "}.get(tag, "")
+        suffixe = "**" if tag == "dt" else ""
+        self.lignes.append(prefixe + texte + suffixe)
+
+
+def llms_full_txt(chemins):
+    """llms-full.txt (GEO) : llms.txt suivi du texte intégral de chaque page, pour les assistants IA."""
+    parties = [llms_txt().rstrip(), "", "---", "", "# Texte intégral des pages", ""]
+    for chemin in chemins:
+        lecteur_md = _VersMarkdown()
+        lecteur_md.feed((ROOT / (chemin or "index.html")).read_text(encoding="utf-8"))
+        lecteur_md._vider()
+        parties += [f"## Page : {url(chemin)}", "", "\n\n".join(lecteur_md.lignes), "", "---", ""]
+    return "\n".join(parties).rstrip() + "\n"
 
 
 def main():
@@ -1250,6 +1317,7 @@ def main():
            + "".join(f"User-agent: {b}\n" for b in robots_ia) + "Allow: /\n\n"
            + f"Sitemap: {url('sitemap.xml')}\nSitemap: {url('sitemap.txt')}\n")
     ecrire("llms.txt", llms_txt())
+    ecrire("llms-full.txt", llms_full_txt([p for p, _, _ in pages if p != "mentions-legales.html"]))
 
     items = "".join(f"""  <item>
     <title>{escape(f"Devlog {p['num']} — {p['titre']}")}</title>

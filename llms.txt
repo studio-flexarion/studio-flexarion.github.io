@@ -57,4 +57,9 @@ Les Sept Daimyō du Vide (boss) :
 
 - [Instagram](https://www.instagram.com/studio.flexarion/)
 - [TikTok](https://www.tiktok.com/@studio.flexarion)
+- [YouTube](https://www.youtube.com/@FlexarionStudioFR)
 - [GitHub](https://github.com/studio-flexarion)
+
+## Version complète
+
+- [llms-full.txt](https://studio-flexarion.github.io/llms-full.txt) : le texte intégral de toutes les pages du site, en un seul fichier Markdown

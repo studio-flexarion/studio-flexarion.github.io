@@ -1,0 +1,1103 @@
+# Flexarion
+
+> Flexarion est un studio de jeux vidéo indépendant français basé à Aix-en-Provence (Provence, France), fondé en 2023 par quatre développeurs issus de l'IUT d'Aix-en-Provence. Son premier jeu, Ronin of the Black Sun, est un action-RPG souls-like de science-fiction où l'on incarne un ronin (samouraï sans maître) dans un shogunat spatial.
+
+À ne pas confondre avec d'autres projets portant un nom proche : le site officiel du studio Flexarion qui développe Ronin of the Black Sun est https://studio-flexarion.github.io/.
+
+## Faits clés
+
+- Nom : Flexarion (aussi « Studio Flexarion »)
+- Type : studio de jeux vidéo indépendant
+- Lieu : Aix-en-Provence (13100), Bouches-du-Rhône, France
+- Fondation : 2023, à la suite d'un projet de groupe à l'IUT d'Aix-en-Provence
+- Équipe : 4 personnes
+- Jeu : Ronin of the Black Sun (action-RPG, souls-like, science-fiction, samouraï)
+- Plateforme : PC (Windows), Steam Deck visé — moteur Unreal Engine 5
+- Calendrier : démo jouable au printemps 2027, accès anticipé fin 2027
+- Modèle : jeu premium (environ 25 €), sans microtransaction
+- Contact : flexarioncontact@gmail.com
+- Devise : « Plier sans rompre. »
+
+## Équipe
+
+- Jean Damez : Cofondateur · Direction créative & game design
+- Wanis Said Boutabouzi : Cofondateur · Programmation & système de combat
+- Rayan Keokham : Cofondateur · Direction artistique & 3D
+- Aymen El Mestari : Cofondateur · Production, son & communication
+
+## Ronin of the Black Sun
+
+Trois siècles après la Grande Éclipse, le Shogun a fait de la lumière du Soleil Noir une arme. Le joueur incarne Kaïen, un ronin ressuscité, et affronte au katana les Sept Daimyō du Vide. Mécaniques principales : parade parfaite (la « Contre-lune »), barre de posture, combat en apesanteur, Cendres d'étoile perdues à la mort. Direction artistique inspirée de la peinture à l'encre japonaise (noir d'encre, cramoisi, vermillon, or). Bande-son : taiko, gong, shakuhachi.
+
+Les Sept Daimyō du Vide (boss) :
+- La Daimyō de la Rouille
+- Le Daimyō de la Marée stellaire
+- La Dame aux Mille Lanternes
+- Le Daimyō de l'Écho
+- La Daimyō du Givre
+- Le Daimyō des Cendres
+- Le Shogun du Soleil Noir
+
+## Pages
+
+- [Accueil](https://studio-flexarion.github.io/) : présentation du studio Flexarion et du jeu, FAQ
+- [Le jeu](https://studio-flexarion.github.io/jeu.html) : univers, mécaniques, boss, bande-annonce, fiche technique
+- [Le studio](https://studio-flexarion.github.io/studio.html) : histoire, équipe, Aix-en-Provence
+- [Devlog](https://studio-flexarion.github.io/devlog/) : journal de développement
+- [Contact et kit presse](https://studio-flexarion.github.io/contact.html) : contact, logos, visuels
+
+## Devlog
+
+- [Devlog 04 — La bande-son du Soleil Noir : taiko, gong et shakuhachi](https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html) : Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.
+- [Devlog 03 — Direction artistique : l'encre, l'or et le vide](https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html) : Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
+- [Devlog 02 — Parade, posture et apesanteur : le système de combat](https://studio-flexarion.github.io/devlog/parade-posture-apesanteur-systeme-de-combat.html) : Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.
+- [Devlog 01 — Un ronin dans l'espace : pourquoi un souls-like de science-fiction](https://studio-flexarion.github.io/devlog/un-ronin-dans-l-espace-souls-like-science-fiction.html) : Un croquis à l'encre, une éclipse au-dessus de la Sainte-Victoire et une question : que devient l'honneur d'un samouraï quand son soleil s'éteint ?
+
+## Réseaux officiels
+
+- [Instagram](https://www.instagram.com/studio.flexarion/)
+- [TikTok](https://www.tiktok.com/@studio.flexarion)
+- [YouTube](https://www.youtube.com/@FlexarionStudioFR)
+- [GitHub](https://github.com/studio-flexarion)
+
+## Version complète
+
+- [llms-full.txt](https://studio-flexarion.github.io/llms-full.txt) : le texte intégral de toutes les pages du site, en un seul fichier Markdown
+
+---
+
+# Texte intégral des pages
+
+## Page : https://studio-flexarion.github.io/
+
+Studio Flexarion · Aix-en-Provence
+
+# RONIN OF THE BLACK SUN Le souls-like de science-fiction du studio Flexarion
+
+Le Soleil Noir s'est éteint. Le Shogun a fait de sa lumière une arme. Vous êtes Kaïen, dernier samouraï du clan Hoshino, ramené à la vie trois siècles trop tard pour sauver les vôtres, mais juste à temps pour les venger.
+
+Découvrir le jeu Lire le devlog Défiler
+
+L'univers
+
+## Quand le soleil s'est éteint, l'honneur s'est éteint avec lui
+
+Au-delà de la Bordure, le Shogunat de Kurogane règne sur le système de Yomi. Sept châteaux orbitaux, les Shiro, gravitent autour d'une étoile éclipsée : le Soleil Noir. Depuis la Grande Éclipse, sa lumière est captive, et ceux qui la gardent sont devenus des monstres.
+
+Ronin of the Black Sun est un jeu de science-fiction qui emprunte au Japon féodal ses codes, ses armures et ses légendes, et les projette dans l'espace : des pagodes en orbite, des torii flottants, des duels au katana dans le silence du vide.
+
+Explorer l'univers
+
+Un Shiro du Shogunat de Kurogane
+
+Le jeu
+
+## Un souls-like où chaque duel se mérite
+
+Action-RPG exigeant, Ronin of the Black Sun vous demande d'observer, de parer et de frapper au bon moment. Mourir fait partie du chemin du ronin.
+
+I
+
+### Le duel au katana
+
+Parez à la dernière seconde pour déclencher la Contre-lune, brisez la posture adverse et portez le Coup de l'Éclipse.
+
+II
+
+### Le combat en apesanteur
+
+Entre les débris des châteaux orbitaux, il n'y a ni haut ni bas. Prenez appui sur le vide et frappez depuis n'importe quel angle.
+
+III
+
+### Un monde de cendres
+
+Reposez-vous aux Torii de lumière, récupérez vos Cendres d'étoile là où vous êtes tombé, et choisissez l'ordre de vos combats.
+
+Toutes les mécaniques
+
+Les ennemis
+
+## Sept Daimyō du Vide vous attendent
+
+Chaque Shiro est gardé par un seigneur corrompu par la lumière du Soleil Noir. Armures démesurées, techniques interdites, arènes sans gravité : chaque Daimyō est un combat que vous n'oublierez pas.
+
+Rencontrer les Daimyō
+
+Un Daimyō du Vide, boss de Ronin of the Black Sun
+
+**année de fondation du studio, à Aix-en-Provence**
+
+2023
+
+**développeurs dans l'équipe**
+
+4
+
+**Daimyō du Vide à affronter**
+
+7
+
+**fins possibles selon votre code d'honneur**
+
+3
+
+La Sainte-Victoire, notre premier Soleil Noir
+
+Le studio
+
+## Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence
+
+Flexarion est un studio indé de quatre développeurs fondé en 2023 à Aix-en-Provence. Nous faisons des jeux de science-fiction exigeants et beaux, à taille humaine, sans crunch et en racontant notre travail en toute transparence.
+
+Notre premier jeu, Ronin of the Black Sun, porte notre devise : comme l'acier d'un katana, plier sans jamais rompre.
+
+Rencontrer l'équipe
+
+Journal de développement
+
+## Les derniers devlogs de Flexarion
+
+Devlog 041 décembre 2026
+
+### La bande-son du Soleil Noir : taiko, gong et shakuhachi
+
+Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.
+
+Lire le devlog →
+
+Devlog 0324 novembre 2026
+
+### Direction artistique : l'encre, l'or et le vide
+
+Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
+
+Lire le devlog →
+
+Devlog 025 novembre 2026
+
+### Parade, posture et apesanteur : le système de combat
+
+Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.
+
+Lire le devlog →
+
+Questions fréquentes
+
+## Questions fréquentes sur Flexarion
+
+### Qu'est-ce que Flexarion ?
+
+Flexarion est un studio de jeux vidéo indépendant basé à Aix-en-Provence. Son premier jeu, Ronin of the Black Sun, est un souls-like de science-fiction où vous incarnez un ronin, un samouraï sans maître, dans un empire spatial inspiré du Japon féodal.
+
+### Quel jeu développe le studio Flexarion ?
+
+Flexarion développe Ronin of the Black Sun, un action-RPG exigeant de type souls-like. On y combat au katana, avec un système de parade et de posture, y compris dans des zones en apesanteur. Découvrir le jeu.
+
+### Où se trouve le studio Flexarion ?
+
+Le studio Flexarion est installé à Aix-en-Provence (13100), dans les Bouches-du-Rhône, en Provence-Alpes-Côte d'Azur, dans un ancien atelier d'imprimeur près du cours Mirabeau.
+
+### Quand sortira Ronin of the Black Sun ?
+
+Une démo jouable est prévue au printemps 2027, suivie d'un accès anticipé sur PC (Windows, Steam Deck visé) à la fin de l'année 2027.
+
+### Comment est née l'idée de Ronin of the Black Sun ?
+
+L'idée est née d'un projet de groupe à l'IUT d'Aix-en-Provence, où les quatre fondateurs de Flexarion étudiaient l'informatique. Un croquis à l'encre, un ronin face à un soleil éclipsé, est devenu le point de départ du jeu. Lire le premier devlog.
+
+### D'où vient le nom Flexarion ?
+
+« Flex » vient du latin flectere, fléchir : comme l'acier d'un katana, replié des dizaines de fois, qui plie sans rompre. « Arion » est le poète grec sauvé des flots par un dauphin charmé par son chant. Lire l'histoire du studio.
+
+### Comment suivre le développement de Flexarion ?
+
+L'équipe publie chaque mois un devlog sur les coulisses du jeu. Vous pouvez aussi vous abonner au flux RSS ou écrire au studio pour rejoindre les playtests. Lire le devlog.
+
+Rejoindre la voie
+
+## Prenez la lame avant tout le monde
+
+Presse, créateurs de contenu ou joueurs : écrivez-nous pour recevoir le kit presse ou rejoindre le prochain playtest de Ronin of the Black Sun.
+
+Contacter le studio
+
+---
+
+## Page : https://studio-flexarion.github.io/jeu.html
+
+- Accueil
+
+- Le jeu
+
+Le jeu · Action-RPG · Science-fiction
+
+# RONIN OF THE BLACK SUN Un souls-like de samouraï dans l'espace, par le studio Flexarion
+
+Incarnez Kaïen, ronin ressuscité, et tranchez votre chemin à travers les Sept Shiro du Shogunat de Kurogane pour libérer la lumière du Soleil Noir.
+
+Le combat Fiche du jeu
+
+L'univers
+
+## Trois siècles après la Grande Éclipse
+
+Il y a trois cents ans, le Shogun de Kurogane a éclipsé l'étoile de Yomi pour capturer sa lumière. Les clans qui ont refusé de s'agenouiller ont été effacés. Le clan Hoshino fut le dernier.
+
+Aujourd'hui, un Torii de lumière s'allume au milieu d'un cimetière de vaisseaux, et un samouraï que tout le monde croyait mort ouvre les yeux. Sans maître, sans clan, sans soleil : un ronin. Il lui reste une lame, et une dette.
+
+Un samouraï sert son seigneur. Un ronin ne sert que sa lame.
+
+> — Proverbe du clan Hoshino
+
+### Le Soleil Noir
+
+Une étoile éclipsée depuis trois siècles. Sa lumière n'a pas disparu : le Shogun l'a scellée.
+
+### Les Sept Shiro
+
+Sept châteaux orbitaux, sept seigneurs, sept sceaux à briser.
+
+### Kaïen
+
+Le ronin que vous incarnez. Dernier du clan Hoshino, exécuté pour avoir refusé un ordre.
+
+### Hoshikiri
+
+« Celle qui tranche les étoiles » : la lame de Kaïen, forgée dans le cœur d'une étoile morte.
+
+Bande-annonce
+
+## La bande-annonce de Ronin of the Black Sun
+
+Vingt secondes pour entrer dans l'univers du studio Flexarion : le Soleil Noir, les Sept Shiro, la Contre-lune et le duel en apesanteur. Musique originale au taiko, au gong et à la flûte.
+
+Montage réalisé à partir de nos concept arts, en attendant les premières images du jeu.
+
+Les coulisses de la bande-son Bande-annonce de Ronin of the Black Sun, par le studio Flexarion.
+
+Mécaniques de jeu
+
+## Comment on joue à Ronin of the Black Sun
+
+Un action-RPG souls-like centré sur le duel : observer, parer, punir. Puis recommencer, un peu meilleur.
+
+I
+
+### Le duel au katana
+
+Chaque combat est un échange de lecture. Attaques légères et lourdes, techniques de iaijutsu et coups chargés : votre lame répond au moindre geste.
+
+II
+
+### La Contre-lune
+
+Parez à la dernière seconde pour renvoyer la force du coup. La parade parfaite épuise la posture de l'ennemi plus vite que n'importe quelle attaque.
+
+III
+
+### Le Pas du Vide
+
+Dans les zones sans gravité, propulsez-vous de débris en débris. Le ronin s'oriente toujours vers son adversaire : le vide devient votre arène.
+
+IV
+
+### Les Torii de lumière
+
+Ces portails sacrés sont vos sanctuaires. Reposez-vous pour reprendre des forces, au prix du retour des ennemis, et méditez pour progresser.
+
+V
+
+### Les Cendres d'étoile
+
+Chaque ennemi vaincu vous donne des Cendres d'étoile. Mourez, et elles restent là où vous êtes tombé : retournez les chercher, si vous l'osez.
+
+VI
+
+### Le Code du ronin
+
+Épargner un ennemi à genoux ou l'achever ? Vos choix d'honneur façonnent le monde, vos alliés et l'une des trois fins du jeu.
+
+Lire le devlog sur le système de combat →
+
+Les boss
+
+## Les Sept Daimyō du Vide
+
+Survolez ou sélectionnez un nom pour découvrir chaque seigneur. Vous les affronterez dans l'ordre de votre choix, sauf le dernier.
+
+- La Daimyō de la Rouille
+
+- Le Daimyō de la Marée stellaire
+
+- La Dame aux Mille Lanternes
+
+- Le Daimyō de l'Écho
+
+- La Daimyō du Givre
+
+- Le Daimyō des Cendres
+
+- Le Shogun du Soleil Noir
+
+Maîtresse du Shiro-Ferraille, elle a fondu ses propres samouraïs pour en faire une armure qui ne cesse de grandir. Premier vrai mur du jeu : on apprend contre elle que la parade vaut mieux que la fuite.
+
+Un Daimyō du Vide
+
+Visuels
+
+## Concept arts de Ronin of the Black Sun
+
+Recherches graphiques de l'équipe artistique. Le jeu est en développement : tout peut encore évoluer. Cliquez sur une image pour l'agrandir.
+
+Kaïen face au Soleil Noir
+
+Un Torii de lumière
+
+Duel en apesanteur
+
+Un Daimyō du Vide
+
+Un Shiro orbital
+
+Lire le devlog sur la direction artistique →
+
+Fiche technique
+
+## Ronin of the Black Sun en bref
+
+Studio
+
+Flexarion (Aix-en-Provence)
+
+Genre
+
+Action-RPG, souls-like
+
+Univers
+
+Science-fiction, Japon féodal
+
+Mode
+
+Solo
+
+Plateformes
+
+PC (Windows), Steam Deck visé
+
+Moteur
+
+Unreal Engine 5
+
+Durée
+
+25 à 35 heures, trois fins
+
+Langues
+
+Français, anglais, japonais ; doublage japonais
+
+Classification
+
+PEGI 16 visé
+
+Modèle
+
+Jeu premium, environ 25 €, sans microtransaction
+
+Feuille de route
+
+## Le chemin du ronin
+
+2024
+
+### Prototype « Lame-Lune »
+
+Validation de la parade parfaite et de la posture.
+
+2025
+
+### Premier Shiro jouable
+
+Le Shiro-Ferraille et sa Daimyō, testés en interne.
+
+Automne 2026
+
+### Annonce et devlog public
+
+Ronin of the Black Sun se dévoile.
+
+Printemps 2027
+
+### Démo jouable
+
+Deux Shiro, trois Daimyō et le combat en apesanteur.
+
+Fin 2027
+
+### Accès anticipé sur PC
+
+Les Shiro s'ouvrent un à un, avec la communauté.
+
+FAQ
+
+## Questions fréquentes sur Ronin of the Black Sun
+
+### Qui développe Ronin of the Black Sun ?
+
+Ronin of the Black Sun est développé par Flexarion, un studio de jeux vidéo indépendant de quatre personnes basé à Aix-en-Provence.
+
+### Ronin of the Black Sun est-il un souls-like ?
+
+Oui. C'est un action-RPG exigeant : les combats demandent d'observer l'adversaire, de parer au bon moment et d'apprendre de ses morts. Des options d'accessibilité permettent d'ajuster la difficulté sans pénalité.
+
+### Sur quelles plateformes pourra-t-on jouer à Ronin of the Black Sun ?
+
+D'abord sur PC (Windows), avec la compatibilité Steam Deck en ligne de mire. Des versions consoles sont à l'étude pour la version 1.0.
+
+### Quand sortira Ronin of the Black Sun ?
+
+Une démo est prévue au printemps 2027, puis un accès anticipé sur PC à la fin de l'année 2027. Les dates précises seront annoncées dans le devlog.
+
+### Combien de temps dure le jeu ?
+
+Comptez 25 à 35 heures pour terminer l'aventure principale, davantage pour vaincre les sept Daimyō et découvrir les trois fins.
+
+### Le jeu sera-t-il traduit en français ?
+
+Le jeu est développé en français. Les textes seront disponibles en français, en anglais et en japonais, avec un doublage japonais.
+
+## Suivez la voie du ronin
+
+Chaque mois, l'équipe de Flexarion raconte les coulisses du jeu. Et les inscriptions au prochain playtest sont ouvertes.
+
+Lire le devlog Rejoindre le playtest
+
+---
+
+## Page : https://studio-flexarion.github.io/studio.html
+
+- Accueil
+
+- Le studio
+
+Studio indépendant · fondé en 2023 · Aix-en-Provence
+
+# Le studio Flexarion : des jeux de science-fiction forgés à Aix-en-Provence
+
+Quatre développeurs, un ancien atelier d'imprimeur près du cours Mirabeau et une conviction : on peut raconter les étoiles, et les samouraïs, depuis la Provence.
+
+Notre histoire
+
+## D'un projet à l'IUT d'Aix à un studio de quatre développeurs
+
+Flexarion n'est pas né dans un garage, mais dans une salle de projet de l'IUT d'Aix-en-Provence. Quatre étudiants en informatique, un projet de groupe, un thème choisi, « l'honneur », et un croquis à l'encre qui ne les a plus quittés : un ronin face à un soleil éclipsé.
+
+Plier sans rompre : c'est le katana, et c'est tout le programme du studio.
+
+> — Jean Damez, directeur créatif
+
+2022
+
+### Un projet à l'IUT d'Aix
+
+Jean, Wanis, Rayan et Aymen se rencontrent à l'IUT d'Aix-en-Provence. Leur projet de groupe met en scène un duel de samouraïs face à une éclipse : l'idée du jeu est née.
+
+2023
+
+### Naissance de Flexarion
+
+Le projet devient une ambition : ils fondent le studio à Aix-en-Provence, dans un ancien atelier d'imprimeur.
+
+2024
+
+### Le prototype « Lame-Lune »
+
+Un an de recherche sur la parade parfaite, testé dans les bars à jeux du pays d'Aix.
+
+2025
+
+### Premier Shiro jouable
+
+Le Shiro-Ferraille et sa Daimyō sont testés en interne. Le studio adopte la semaine de quatre jours.
+
+2026
+
+### Ronin of the Black Sun se dévoile
+
+Le jeu est annoncé et le devlog public ouvre ses portes.
+
+2027
+
+### Accès anticipé
+
+Prochaine étape : la démo, puis la sortie en accès anticipé sur PC.
+
+Le nom
+
+## Pourquoi « Flexarion » ?
+
+Flex, du latin flectere, « fléchir » : comme l'acier d'un katana, replié et martelé des dizaines de fois, qui plie sans jamais rompre.
+
+Arion, du nom du poète grec que la légende dit sauvé des flots par un dauphin charmé par son chant : la preuve qu'une belle histoire peut vous tirer des pires tempêtes.
+
+Un studio souple, des récits qui portent. Et un premier jeu qui porte ces valeurs : Ronin of the Black Sun.
+
+L'équipe
+
+## L'équipe de Flexarion
+
+Quatre développeurs aux spécialités complémentaires, un seul atelier et une règle : chaque vendredi, tout le monde joue au jeu de tout le monde.
+
+### Jean Damez
+
+Cofondateur · Direction créative & game design
+
+Il a dessiné le premier ronin à l'encre et écrit la mythologie du Soleil Noir. Il règle aussi chaque fenêtre de parade pour que la mort soit toujours méritée. Lire son devlog.
+
+### Wanis Said Boutabouzi
+
+Cofondateur · Programmation & système de combat
+
+Architecte du système de combat et de l'apesanteur. Il refuse de livrer une attaque qui ne répond pas en moins de cent millisecondes. Lire son devlog.
+
+### Rayan Keokham
+
+Cofondateur · Direction artistique & 3D
+
+Il a imposé l'encre, l'or et le vermillon. Il peint les décors du jeu comme on trace un ensō : d'un seul geste, ou pas du tout. Lire son devlog.
+
+### Aymen El Mestari
+
+Cofondateur · Production, son & communication
+
+Il garde le cap du planning sans jamais faire crunch l'équipe, compose l'ambiance sonore (shakuhachi, taiko et synthétiseurs) et répond à la presse.
+
+Notre méthode
+
+## Un studio indépendant, à taille humaine
+
+### Zéro crunch
+
+Semaine de quatre jours, pas d'heures cachées. Un jeu en retard se rattrape ; une équipe épuisée, non.
+
+### Développement ouvert
+
+Un devlog par mois, chiffres et échecs compris.
+
+### Accessibilité
+
+Exigeant ne veut pas dire fermé : options de confort pensées dès le prototype.
+
+### Respect des cultures
+
+Relectures par une traductrice et conseils de pratiquants d'arts martiaux.
+
+La Sainte-Victoire, vue depuis l'atelier (ou presque)
+
+Notre port d'attache
+
+## Un studio de jeux vidéo ancré à Aix-en-Provence
+
+Aix-en-Provence n'est pas un décor : c'est notre matière première. La Sainte-Victoire, que Cézanne a peinte des dizaines de fois, nous a donné le Soleil Noir, visible depuis tout le jeu. Le mistral, qui nettoie le ciel en une nuit, souffle dans nos arènes en apesanteur.
+
+La ville est aussi un vivier : université, écoles d'art et d'informatique, associations de créateurs. Nous y recrutons nos stagiaires et y testons nos prototypes.
+
+Flexarion — 13100 Aix-en-Provence, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur
+
+## Une idée, une question, une candidature ?
+
+Stage, collaboration, intervention dans une école ou simple envie de parler de samouraïs et de science-fiction : la porte de l'atelier est ouverte.
+
+Écrire à l'équipe Découvrir le jeu
+
+---
+
+## Page : https://studio-flexarion.github.io/devlog/
+
+- Accueil
+
+- Devlog
+
+Journal de développement
+
+# Le devlog de Flexarion
+
+Combat, direction artistique, univers : chaque mois, l'équipe du studio raconte la fabrication de son souls-like de science-fiction, sans filtre.
+
+Devlog 041 décembre 2026
+
+## La bande-son du Soleil Noir : taiko, gong et shakuhachi
+
+Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.
+
+Lire le devlog →
+
+Devlog 0324 novembre 2026
+
+## Direction artistique : l'encre, l'or et le vide
+
+Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
+
+Lire le devlog →
+
+Devlog 025 novembre 2026
+
+## Parade, posture et apesanteur : le système de combat
+
+Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.
+
+Lire le devlog →
+
+Devlog 0112 octobre 2026
+
+## Un ronin dans l'espace : pourquoi un souls-like de science-fiction
+
+Un croquis à l'encre, une éclipse au-dessus de la Sainte-Victoire et une question : que devient l'honneur d'un samouraï quand son soleil s'éteint ?
+
+Lire le devlog →
+
+## Ne manquez aucun devlog
+
+Abonnez-vous au flux RSS ou proposez-nous un sujet : nous y répondrons dans un prochain article.
+
+Flux RSSProposer un sujet
+
+---
+
+## Page : https://studio-flexarion.github.io/contact.html
+
+- Accueil
+
+- Contact & presse
+
+Contact & presse
+
+# Contacter le studio Flexarion
+
+Presse, créateurs de contenu, festivals, partenaires ou joueurs : l'équipe lit et répond elle-même à tous les messages, en français ou en anglais.
+
+## Écrire au studio
+
+Interview, clé de test, playtest, collaboration ou candidature spontanée :
+
+flexarioncontact@gmail.com
+
+Réponse sous 72 heures ouvrées. Studio basé à Aix-en-Provence (13100). Rencontres sur rendez-vous.
+
+## Suivre Flexarion
+
+- InstagramSuivre
+
+- TikTokSuivre
+
+- YouTubeSuivre
+
+- GitHubSuivre
+
+S'abonner au flux RSS du devlog
+
+Kit presse
+
+## Kit presse Flexarion
+
+Tous les éléments ci-dessous sont libres d'utilisation pour parler du studio et du jeu.
+
+### Fiche d'identité
+
+Studio
+
+Flexarion, studio de jeux vidéo indépendant
+
+Fondation
+
+2023, Aix-en-Provence (France)
+
+Équipe
+
+4 personnes : Jean Damez, Wanis Said Boutabouzi, Rayan Keokham, Aymen El Mestari
+
+Jeu
+
+Ronin of the Black Sun, souls-like de science-fiction
+
+Plateforme
+
+PC (Windows), Steam Deck visé
+
+Sortie
+
+Démo printemps 2027, accès anticipé fin 2027
+
+Contact presse
+
+flexarioncontact@gmail.com
+
+### Présentation courte
+
+Flexarion est un studio de jeux vidéo indépendant d'Aix-en-Provence. Son premier jeu, Ronin of the Black Sun, est un souls-like de science-fiction où l'on incarne un ronin dans un shogunat spatial.
+
+### Présentation longue
+
+Né d'un projet étudiant à l'IUT d'Aix-en-Provence et fondé en 2023 par quatre développeurs, Flexarion développe des jeux de science-fiction exigeants et esthétiques. Son premier titre, Ronin of the Black Sun, est un action-RPG souls-like : le joueur incarne Kaïen, ronin ressuscité trois siècles après la Grande Éclipse, et affronte au katana les Sept Daimyō du Vide pour libérer la lumière du Soleil Noir. Le jeu mêle duels de précision, combat en apesanteur et une direction artistique inspirée de la peinture à l'encre japonaise.
+
+### Logos et visuels
+
+- Logo Flexarion (SVG)Télécharger
+
+- Logo Flexarion (PNG 512 px)Télécharger
+
+- Visuel clé Ronin of the Black Sun (PNG 1200 × 630)Télécharger
+
+- Key art : le ronin et le Soleil NoirTélécharger
+
+- Concept art : un Daimyō du VideTélécharger
+
+- Concept art : duel en apesanteurTélécharger
+
+- Concept art : Torii de lumièreTélécharger
+
+- Concept art : Shiro orbitalTélécharger
+
+---
+
+## Page : https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html
+
+- Accueil
+
+- Devlog
+
+- Devlog 04
+
+Devlog 04Son · Musique
+
+# Devlog 04 — La bande-son du Soleil Noir : taiko, gong et shakuhachi
+
+Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.
+
+Par Aymen El Mestari1 décembre 20265 min de lecture
+
+Dans Ronin of the Black Sun, on meurt souvent. Et presque toujours parce qu'on n'a pas entendu venir le coup. Le son d'un souls-like n'est pas un décor : c'est la moitié du système de combat. Pour notre première bande-annonce, nous avons donc commencé par la musique, avant même le montage.
+
+## Trois instruments, trois rôles
+
+Instrument
+
+Ce qu'il signifie dans le jeu
+
+Taiko (tambour japonais)
+
+La tension, le combat, le cœur qui s'emballe
+
+Gong
+
+Le sacré : les Torii de lumière, les grandes révélations
+
+Flûte façon shakuhachi
+
+La solitude du ronin, les moments de calme
+
+Le vocabulaire sonore de Ronin of the Black Sun.
+
+La flûte joue dans la gamme miyako-bushi (ré, mi bémol, sol, la, si bémol), une gamme pentatonique japonaise qui sonne immédiatement « ancienne » à l'oreille occidentale. Chaque note commence un demi-ton trop bas puis glisse vers la bonne hauteur, comme le souffle d'un joueur de shakuhachi.
+
+## Une bande-son écrite en code
+
+Petite équipe, petit budget : nous n'avions ni studio d'enregistrement, ni banque de sons. Toute la musique de la bande-annonce a donc été synthétisée par un programme, sans aucun échantillon. Un taiko, par exemple, c'est une onde grave dont la hauteur chute très vite (d'environ 140 à 50 Hz en quelques centièmes de seconde), plus un bref souffle pour la frappe de la baguette. Le choc de deux katanas, c'est une poignée de fréquences aiguës « inharmoniques », qui ne forment pas d'accord et s'éteignent à des vitesses différentes : c'est ce qui donne ce son métallique qui vibre.
+
+Avantage inattendu : la musique est 100 % originale, donc libre de droits, et chaque son est calé à l'image près sur le montage.
+
+## Le silence comme effet sonore
+
+Le moment le plus fort de la bande-annonce est… silencieux. À l'écran « Tombé au combat », tout se coupe : il ne reste qu'un sifflement d'oreille et deux battements de cœur. Dans le jeu, nous ferons pareil : la mort ne s'accompagne pas d'une musique triste, mais d'un vide. C'est ce vide qui donne envie de se relever.
+
+## Regardez (et écoutez) la bande-annonce
+
+Bande-annonce de Ronin of the Black Sun, par le studio Flexarion.
+
+## Et ensuite ?
+
+Dans le jeu, la musique réagira au combat : plus la posture d'un Daimyō est proche de se briser, plus le taiko accélère. Pour comprendre la posture, relisez notre devlog sur le système de combat, ou découvrez la page du jeu.
+
+Aymen El Mestari · Production, son & communication Membre de l'équipe Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence.
+
+← Devlog précédentDirection artistique : l'encre, l'or et le vide
+
+## Envie de prendre la lame ?
+
+Les inscriptions au prochain playtest de Ronin of the Black Sun sont ouvertes. Écrivez-nous, nous vous gardons une place.
+
+Rejoindre le playtest Tous les devlogs
+
+---
+
+## Page : https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html
+
+- Accueil
+
+- Devlog
+
+- Devlog 03
+
+Devlog 03Direction artistique · Univers
+
+# Devlog 03 — Direction artistique : l'encre, l'or et le vide
+
+Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.
+
+Par Rayan Keokham24 novembre 20266 min de lecture
+
+Quand nous avons commencé Ronin of the Black Sun, la question n'était pas « à quoi ressemble un samouraï dans l'espace ? », mais « comment éviter qu'il ressemble à tous les autres ? ». La science-fiction a ses néons, la fantasy sombre ses cathédrales. Nous voulions autre chose : une estampe japonaise qu'on aurait laissée brûler au bord d'un trou noir.
+
+## Six couleurs, pas une de plus
+
+Toute l'image du jeu tient dans une palette de six teintes, que nous appelons « encre et braise ». Chaque couleur a un rôle précis, et nous refusons d'en ajouter une septième.
+
+Couleur
+
+Code
+
+Rôle dans le jeu
+
+Encre
+
+#08070b
+
+Le vide, les silhouettes, tout ce qui menace
+
+Vide
+
+#1a1530
+
+La profondeur de l'espace, les zones sans gravité
+
+Sang séché
+
+#5a0f14
+
+Les terres du Shogunat, la corruption
+
+Vermillon
+
+#b8322a
+
+Le danger, les sceaux, les coups critiques
+
+Or ancien
+
+#c9a45c
+
+La lumière captive du Soleil Noir, les Torii de repos
+
+Cendre
+
+#e8e1d3
+
+La lame du ronin, l'interface, le texte
+
+La palette « encre et braise » de Ronin of the Black Sun.
+
+La règle la plus importante : le vermillon signifie toujours le danger. Si un élément est rouge, il peut vous tuer. Les joueurs l'apprennent en quelques minutes, sans le moindre tutoriel.
+
+## Lire une silhouette à dix mètres
+
+Dans un souls-like, comprendre un ennemi avant qu'il ne frappe est une question de survie. Chaque adversaire de Ronin of the Black Sun doit donc être reconnaissable en silhouette pure, en noir sur fond clair. Nous imprimons nos personnages en vignettes de deux centimètres : si l'équipe ne devine pas leur arme et leur attaque principale, le design repart à zéro.
+
+C'est pour cela que les Daimyō du Vide portent des casques démesurés, des cornes en croissant et des bannières dans le dos : ce sont des formes qu'on lit de loin, même dans le chaos d'un combat en apesanteur.
+
+Un Daimyō du Vide : une forme lisible avant d'être un personnage.
+
+## L'encre comme matière
+
+Nos textures ne cherchent pas le réalisme. Les rochers, les armures et même les nébuleuses sont peints avec des coups de pinceau inspirés du sumi-e, la peinture japonaise à l'encre. Les bords sont irréguliers, l'encre « bave » légèrement : en jeu, cela donne l'impression de traverser un rouleau peint plutôt qu'une simulation spatiale.
+
+Le motif central est le Soleil Noir : une éclipse permanente, un disque d'encre cerclé d'or. On le voit depuis presque tous les lieux du jeu, comme la Sainte-Victoire se voit depuis presque tout le pays d'Aix. Ce n'est pas un hasard.
+
+## Ce que nous avons abandonné
+
+- Le bleu néon : trop associé à la science-fiction « cyberpunk », il effaçait le côté japonais ancien.
+
+- Les casques fermés pour le héros : le chapeau de paille du ronin raconte mieux sa solitude qu'une visière.
+
+- Le photoréalisme : hors de portée pour une équipe de quatre, et contraire à l'idée d'estampe.
+
+## Et ensuite ?
+
+Le prochain devlog sera consacré à la musique du jeu : shakuhachi, taiko et synthétiseurs. En attendant, découvrez l'univers complet du jeu ou relisez notre devlog sur le système de combat.
+
+Rayan Keokham · Direction artistique & 3D Membre de l'équipe Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence.
+
+← Devlog précédentParade, posture et apesanteur : le système de combatDevlog suivant →La bande-son du Soleil Noir : taiko, gong et shakuhachi
+
+## Envie de prendre la lame ?
+
+Les inscriptions au prochain playtest de Ronin of the Black Sun sont ouvertes. Écrivez-nous, nous vous gardons une place.
+
+Rejoindre le playtest Tous les devlogs
+
+---
+
+## Page : https://studio-flexarion.github.io/devlog/parade-posture-apesanteur-systeme-de-combat.html
+
+- Accueil
+
+- Devlog
+
+- Devlog 02
+
+Devlog 02Game design · Programmation
+
+# Devlog 02 — Parade, posture et apesanteur : le système de combat
+
+Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.
+
+Par Wanis Said Boutabouzi5 novembre 20267 min de lecture
+
+Ronin of the Black Sun est un jeu de duels. Pas de fusil, pas de vaisseau à piloter : un ronin, une lame et des adversaires qui en savent souvent plus que vous. Tout le jeu repose donc sur une question : qu'est-ce qui rend un coup de katana satisfaisant ? Après huit mois de prototypes, voici notre réponse.
+
+## La parade parfaite : la « Contre-lune »
+
+Lever sa garde au bon moment ne protège pas seulement : cela renvoie l'énergie du coup vers l'attaquant. Nous appelons cette parade parfaite la Contre-lune, en référence à l'arc de lumière qu'elle dessine.
+
+La fenêtre est volontairement courte, mais pas cruelle : 10 images à 60 images par seconde, soit environ 167 millisecondes. En dessous de 8 images, nos testeurs avaient l'impression de jouer à la loterie ; au-dessus de 12, la parade devenait automatique.
+
+Action
+
+Fenêtre
+
+Effet
+
+Contre-lune (parade parfaite)
+
+10 images (~167 ms)
+
+Aucun dégât, forte perte de posture pour l'ennemi
+
+Garde simple
+
+Maintenue
+
+Dégâts réduits, mais votre posture baisse
+
+Pas du Vide (esquive)
+
+14 images d'invulnérabilité
+
+Repositionnement, coûte de l'endurance
+
+Coup de l'Éclipse
+
+Posture ennemie brisée
+
+Coup fatal ou très lourds dégâts sur un boss
+
+Les fenêtres de combat de Ronin of the Black Sun, version de novembre 2026.
+
+## La posture : briser la garde plutôt que la vie
+
+Chaque combattant a une barre de vie et une barre de posture. Les parades parfaites, les coups lourds et les attaques dans le dos remplissent la posture adverse. Quand elle est pleine, la garde se brise et vous pouvez porter le Coup de l'Éclipse.
+
+Dans le moteur, la résolution d'un coup reçu tient en quelques lignes :
+
+// Résolution d'une attaque reçue pendant la garde EResultat UComposantDuel::ResoudreCoup(const FCoup& Coup) { const float Delai = Coup.InstantImpact - InstantDebutGarde; if (Delai >= 0.f && Delai <= FenetreContreLune) // 10 images à 60 i/s { Coup.Attaquant->AjouterPosture(Coup.Degats * 1.5f); return EResultat::ContreLune; } Posture += Coup.Degats * 0.6f; // la garde simple use votre posture return Posture >= PostureMax ? EResultat::GardeBrisee : EResultat::Bloque; }
+
+Le détail important est le multiplicateur de 1,5 : une parade parfaite fait plus mal à la posture de l'ennemi que la plupart de vos attaques. Le jeu récompense la lecture de l'adversaire, pas l'agressivité.
+
+## Se battre sans sol : l'apesanteur
+
+Plusieurs zones du jeu se déroulent dans le vide, entre les débris des châteaux orbitaux. Notre premier prototype de combat en apesanteur était injouable : les joueurs perdaient leurs repères en quelques secondes.
+
+La solution est venue d'une règle simple : le ronin s'oriente toujours vers son adversaire. Le « haut » de l'écran devient la direction de la tête du personnage, et le verrouillage de cible garde l'ennemi au centre. Le joueur peut ensuite utiliser le Pas du Vide pour se propulser d'un débris à l'autre, et frapper depuis n'importe quel angle.
+
+> « Dans le vide, il n'y a ni haut ni bas. Il n'y a que toi, et celui que tu dois vaincre. »
+
+## Difficile, mais jamais injuste
+
+Ronin of the Black Sun est exigeant, et nous l'assumons. Mais nous avons fixé trois règles :
+
+- chaque attaque ennemie dangereuse est annoncée par un signal visuel et sonore ;
+
+- aucun coup ne peut vous tuer en partant d'une barre de vie pleine, sauf dans les combats facultatifs ;
+
+- des options d'accessibilité (ralentissement du jeu, fenêtres de parade élargies) sont disponibles sans pénalité.
+
+## Et ensuite ?
+
+Dans le prochain devlog, Rayan présentera la direction artistique du jeu. Vous pouvez aussi découvrir toutes les mécaniques du jeu ou vous inscrire au prochain playtest.
+
+Wanis Said Boutabouzi · Programmation & système de combat Membre de l'équipe Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence.
+
+← Devlog précédentUn ronin dans l'espace : pourquoi un souls-like de science-fictionDevlog suivant →Direction artistique : l'encre, l'or et le vide
+
+## Envie de prendre la lame ?
+
+Les inscriptions au prochain playtest de Ronin of the Black Sun sont ouvertes. Écrivez-nous, nous vous gardons une place.
+
+Rejoindre le playtest Tous les devlogs
+
+---
+
+## Page : https://studio-flexarion.github.io/devlog/un-ronin-dans-l-espace-souls-like-science-fiction.html
+
+- Accueil
+
+- Devlog
+
+- Devlog 01
+
+Devlog 01Studio · Univers
+
+# Devlog 01 — Un ronin dans l'espace : pourquoi un souls-like de science-fiction
+
+Un croquis à l'encre, une éclipse au-dessus de la Sainte-Victoire et une question : que devient l'honneur d'un samouraï quand son soleil s'éteint ?
+
+Par Jean Damez12 octobre 20266 min de lecture
+
+Bienvenue dans le premier devlog de Flexarion ! Chaque mois, l'équipe racontera ici la fabrication de notre jeu, Ronin of the Black Sun, avec ses réussites, ses impasses et ses chiffres. Pour commencer, il fallait répondre à la question qu'on nous pose le plus souvent : pourquoi un samouraï dans l'espace ?
+
+## Tout est parti d'un croquis
+
+Tout a commencé par un projet de groupe à l'IUT d'Aix-en-Provence, où nous étions tous les quatre étudiants en informatique. Le sujet était libre ; nous avons choisi « l'honneur ». Pour la première maquette, j'ai dessiné à l'encre un ronin de dos, face à un soleil éclipsé. Pas de décor, pas d'époque : juste un chapeau de paille, une lame et un disque noir cerclé d'or. Wanis a regardé le dessin et a dit : « Et si ce soleil était une étoile morte, et que le shogun l'avait éteinte lui-même ? » Ronin of the Black Sun venait de naître.
+
+## Pourquoi un souls-like ?
+
+Parce que le genre raconte exactement ce que vit un ronin : la solitude, l'échec répété, et la maîtrise qui vient lentement. Dans un souls-like, mourir n'est pas une punition, c'est une leçon. Chaque duel perdu vous apprend quelque chose sur votre adversaire, et sur vous-même.
+
+Nous voulions aussi des combats où la précision compte plus que les statistiques. Un bon joueur doit pouvoir vaincre un Daimyō du Vide avec l'équipement de départ. C'est difficile, mais c'est possible.
+
+## Pourquoi l'espace ?
+
+Le Japon féodal et la science-fiction partagent un thème que nous aimons : la fin d'un monde. Les samouraïs ont vu disparaître leur ordre ; nos personnages voient s'éteindre leur étoile. L'espace nous offre aussi ce que la Terre ne peut pas donner : des duels en apesanteur, des châteaux qui flottent en orbite et un silence absolu entre deux coups de lame.
+
+Dans Ronin of the Black Sun, le Shogunat de Kurogane a scellé la lumière du Soleil Noir pour en faire une arme. Vous incarnez Kaïen, le dernier samouraï du clan Hoshino, exécuté pour avoir refusé d'obéir, puis ramené à la vie trois siècles plus tard par un Torii de lumière.
+
+Un Shiro, château orbital du Shogunat de Kurogane.
+
+## Ce que nous ne ferons pas
+
+- Pas de difficulté gratuite : chaque mort doit être compréhensible.
+
+- Pas de monde ouvert vide : sept châteaux denses plutôt qu'une carte immense.
+
+- Pas de clichés : nous travaillons avec des pratiquants de kendo et relisons nos textes japonais avec une traductrice.
+
+## Pourquoi depuis Aix-en-Provence ?
+
+Parce que c'est ici que l'équipe s'est rencontrée, et parce que la Sainte-Victoire nous a donné notre image la plus forte. Un soir, en la regardant se découper sur un ciel rouge, nous avons compris que le Soleil Noir devait être visible depuis tout le jeu, comme la montagne l'est depuis toute la ville. Pour en savoir plus, lisez l'histoire du studio Flexarion.
+
+## Et ensuite ?
+
+Le prochain devlog détaillera le système de combat du jeu : parade, posture et apesanteur. D'ici là, découvrez le jeu en détail.
+
+Jean Damez · Direction créative & game design Membre de l'équipe Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence.
+
+Devlog suivant →Parade, posture et apesanteur : le système de combat
+
+## Envie de prendre la lame ?
+
+Les inscriptions au prochain playtest de Ronin of the Black Sun sont ouvertes. Écrivez-nous, nous vous gardons une place.
+
+Rejoindre le playtest Tous les devlogs
+
+---
