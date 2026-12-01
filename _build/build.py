@@ -63,8 +63,8 @@ POSTS = [
         "slug": "bande-son-taiko-gong-shakuhachi",
         "num": "04", "date": "2026-12-01",
         "titre": "La bande-son du Soleil Noir : taiko, gong et shakuhachi",
-        "title": "La bande-son de Ronin of the Black Sun : taiko, gong et shakuhachi — Devlog 04",
-        "description": "Comment le studio Flexarion a composé la bande-son de Ronin of the Black Sun : taiko, gong, flûte shakuhachi et chocs de katana, entièrement synthétisés par du code.",
+        "title": "Bande-son : taiko, gong et shakuhachi · Devlog 04",
+        "description": "Comment Flexarion a composé la bande-son de Ronin of the Black Sun : taiko, gong, shakuhachi et chocs de katana, synthétisés par du code.",
         "chapo": "Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.",
         "auteur": "Aymen El Mestari", "role": "Production, son & communication", "sceau": "音",
         "image": "flexarion-torii-de-lumiere-sanctuaire.svg", "w": 1200, "h": 700,
@@ -103,8 +103,8 @@ POSTS = [
         "slug": "direction-artistique-encre-or-et-vide",
         "num": "03", "date": "2026-11-24",
         "titre": "Direction artistique : l'encre, l'or et le vide",
-        "title": "Direction artistique de Ronin of the Black Sun : l'encre, l'or et le vide — Devlog 03",
-        "description": "Comment le studio Flexarion a créé la direction artistique de son souls-like de science-fiction : palette encre et braise, silhouettes de samouraïs et soleil noir.",
+        "title": "Direction artistique : encre, or et vide · Devlog 03",
+        "description": "Comment Flexarion a créé la direction artistique de son souls-like de science-fiction : palette encre et braise, samouraïs et soleil noir.",
         "chapo": "Six couleurs, des silhouettes lisibles à dix mètres et un soleil qui ne brille plus : les règles qui donnent son identité visuelle à Ronin of the Black Sun.",
         "auteur": "Rayan Keokham", "role": "Direction artistique & 3D", "sceau": "墨",
         "image": "flexarion-palette-encre-et-braise.svg", "w": 1200, "h": 630,
@@ -155,7 +155,7 @@ POSTS = [
         "slug": "parade-posture-apesanteur-systeme-de-combat",
         "num": "02", "date": "2026-11-05",
         "titre": "Parade, posture et apesanteur : le système de combat",
-        "title": "Le système de combat de Ronin of the Black Sun : parade, posture et apesanteur — Devlog 02",
+        "title": "Combat : parade, posture et apesanteur · Devlog 02",
         "description": "Fenêtres de parade, barre de posture et duels au katana en apesanteur : le studio Flexarion détaille le système de combat de son souls-like de samouraï.",
         "chapo": "Dix images pour parer, une barre de posture à briser et des combats sans sol ni plafond : comment nous avons conçu les duels au katana de Ronin of the Black Sun.",
         "auteur": "Wanis Said Boutabouzi", "role": "Programmation & système de combat", "sceau": "剣",
@@ -217,7 +217,7 @@ POSTS = [
         "slug": "un-ronin-dans-l-espace-souls-like-science-fiction",
         "num": "01", "date": "2026-10-12",
         "titre": "Un ronin dans l'espace : pourquoi un souls-like de science-fiction",
-        "title": "Un ronin dans l'espace : pourquoi Flexarion fait un souls-like de science-fiction — Devlog 01",
+        "title": "Pourquoi un souls-like de science-fiction · Devlog 01",
         "description": "Premier devlog du studio Flexarion : pourquoi une équipe d'Aix-en-Provence a choisi de faire un souls-like de science-fiction où l'on incarne un ronin.",
         "chapo": "Un croquis à l'encre, une éclipse au-dessus de la Sainte-Victoire et une question : que devient l'honneur d'un samouraï quand son soleil s'éteint ?",
         "auteur": "Jean Damez", "role": "Direction créative & game design", "sceau": "夢",
@@ -499,7 +499,7 @@ def accueil():
   <div class="container">
     <div class="heros__contenu">
       <p class="heros__sur entree">Studio Flexarion · Aix-en-Provence</p>
-      <h1 id="titre"><span class="titre-jeu"><span class="titre-lettres">RONIN</span><span class="titre-lettres titre-jeu__suite">OF THE BLACK SUN</span></span><span class="sous-titre entree" style="--delai:.9s">Le souls-like de science-fiction du studio Flexarion</span></h1>
+      <h1 id="titre"><span class="titre-jeu"><span class="titre-lettres">RONIN</span> <span class="titre-lettres titre-jeu__suite">OF THE BLACK SUN</span></span> <span class="sous-titre entree" style="--delai:.9s">Le souls-like de science-fiction du studio Flexarion</span></h1>
       <p class="chapeau entree" style="--delai:1.1s">Le Soleil Noir s'est éteint. Le Shogun a fait de sa lumière une arme. Vous êtes Kaïen, dernier samouraï du clan Hoshino, ramené à la vie trois siècles trop tard pour sauver les vôtres, mais juste à temps pour les venger.</p>
       <div class="actions entree" style="--delai:1.3s">
         <a class="btn btn--plein" href="jeu.html">Découvrir le jeu <span class="fleche" aria-hidden="true">→</span></a>
@@ -621,8 +621,8 @@ def accueil():
   </div>
 </section>'''
     return page("index.html",
-                "Flexarion · Studio de jeux vidéo à Aix-en-Provence — Ronin of the Black Sun",
-                "Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence, développe Ronin of the Black Sun, un souls-like de science-fiction où vous incarnez un ronin face aux Daimyō du Vide.",
+                "Flexarion · Studio indé à Aix · Ronin of the Black Sun",
+                "Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence, crée Ronin of the Black Sun, un souls-like de science-fiction où vous incarnez un ronin.",
                 corps, ld(ORGANISATION, site_ld, JEU, faq_ld))
 
 
@@ -679,7 +679,7 @@ def jeu():
   <div class="container">
     {ariane(crumbs)}
     <p class="heros__sur entree">Le jeu · Action-RPG · Science-fiction</p>
-    <h1 id="titre"><span class="titre-jeu"><span class="titre-lettres">RONIN</span><span class="titre-lettres titre-jeu__suite">OF THE BLACK SUN</span></span><span class="sous-titre entree" style="--delai:.9s">Un souls-like de samouraï dans l'espace, par le studio Flexarion</span></h1>
+    <h1 id="titre"><span class="titre-jeu"><span class="titre-lettres">RONIN</span> <span class="titre-lettres titre-jeu__suite">OF THE BLACK SUN</span></span> <span class="sous-titre entree" style="--delai:.9s">Un souls-like de samouraï dans l'espace, par le studio Flexarion</span></h1>
     <p class="chapeau entree" style="--delai:1.1s">Incarnez Kaïen, ronin ressuscité, et tranchez votre chemin à travers les Sept Shiro du Shogunat de Kurogane pour libérer la lumière du Soleil Noir.</p>
     <div class="actions entree" style="--delai:1.3s"><a class="btn btn--plein" href="#mecaniques">Le combat <span class="fleche" aria-hidden="true">→</span></a><a class="btn" href="#fiche">Fiche du jeu</a></div>
   </div>
@@ -817,8 +817,8 @@ def jeu():
   </div></div>
 </section>'''
     return page("jeu.html",
-                "Ronin of the Black Sun — Souls-like de samouraï du studio Flexarion",
-                "Ronin of the Black Sun, du studio Flexarion, est un action-RPG souls-like de science-fiction : incarnez un ronin, maîtrisez le katana et la parade, et affrontez les Sept Daimyō du Vide. Univers, combat, visuels.",
+                "Ronin of the Black Sun, le souls-like de Flexarion",
+                "Ronin of the Black Sun, souls-like de science-fiction du studio Flexarion : incarnez un ronin et affrontez au katana les Sept Daimyō du Vide.",
                 corps, ld(JEU, page_ld, VIDEO, faq_ld, fil(crumbs)))
 
 
@@ -932,8 +932,8 @@ def studio():
   </div></div>
 </section>'''
     return page("studio.html",
-                "Le studio Flexarion — Studio de jeux vidéo indépendant à Aix-en-Provence",
-                "Découvrez Flexarion, studio de jeux vidéo indépendant fondé en 2023 à Aix-en-Provence : son histoire, l'origine de son nom et l'équipe de quatre développeurs qui crée un souls-like de science-fiction.",
+                "Le studio Flexarion · Jeux vidéo à Aix-en-Provence",
+                "Flexarion, studio de jeux vidéo indépendant fondé en 2023 à Aix-en-Provence : son histoire, l'origine de son nom et ses quatre développeurs.",
                 corps, ld(org, about, fil(crumbs)))
 
 
@@ -968,8 +968,8 @@ def devlog_index():
   </div></div>
 </section>'''
     return page("devlog/index.html",
-                "Devlog Flexarion — Journal de développement du souls-like de science-fiction",
-                "Le devlog du studio Flexarion : coulisses du développement de Ronin of the Black Sun, souls-like de samouraï dans l'espace. Système de combat, direction artistique et univers.",
+                "Devlog Flexarion · Coulisses de Ronin of the Black Sun",
+                "Le devlog de Flexarion : les coulisses de Ronin of the Black Sun, souls-like de samouraï dans l'espace. Combat, direction artistique et univers.",
                 corps, ld(blog, fil(crumbs)))
 
 
@@ -1020,7 +1020,7 @@ def billet(p, i):
     <div class="actions"><a class="btn btn--plein" href="../contact.html">Rejoindre le playtest <span class="fleche" aria-hidden="true">→</span></a><a class="btn" href="/devlog/">Tous les devlogs</a></div>
   </div></div>
 </section>'''
-    return page(f"devlog/{p['slug']}.html", p["title"] + " | Flexarion", p["description"], corps,
+    return page(f"devlog/{p['slug']}.html", p["title"], p["description"], corps,
                 ld(art, fil(crumbs)), og=f"assets/img/og-devlog-{p['num']}.png", og_alt=p["alt"], type_og="article",
                 head_extra=f'<meta property="article:published_time" content="{p["date"]}">\n<meta property="article:author" content="{escape(p["auteur"])}">\n')
 
@@ -1095,8 +1095,8 @@ def contact():
     </div>
   </div>
 </section>'''
-    return page("contact.html", "Contact & kit presse — Flexarion, studio de jeux vidéo à Aix-en-Provence",
-                "Contactez Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence. Kit presse du souls-like de science-fiction Ronin of the Black Sun : fiche, logos et visuels à télécharger.",
+    return page("contact.html", "Contact et presse · Studio Flexarion, Aix-en-Provence",
+                "Contactez Flexarion, studio indé à Aix-en-Provence, et téléchargez le kit presse de Ronin of the Black Sun : fiche, logos et visuels.",
                 corps, ld(org, cp, fil(crumbs)))
 
 
