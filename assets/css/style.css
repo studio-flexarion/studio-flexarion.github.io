@@ -372,3 +372,6 @@ caption { caption-side: bottom; padding-top: 10px; font-size: .95rem; color: var
   .js .revele, .js .revele-encre > *:first-child, .js .titre-lettres .l, .js .entree { opacity: 1; transform: none; clip-path: none; filter: none; }
   .bandeau__piste { animation: none; }
 }
+
+/* Bande-annonce verticale */
+.video-verticale { display: block; width: min(100%, 360px); height: auto; aspect-ratio: 9 / 16; background: #000; border: 1px solid var(--ligne-forte); box-shadow: 0 40px 80px -30px rgba(184, 50, 42, .6); }

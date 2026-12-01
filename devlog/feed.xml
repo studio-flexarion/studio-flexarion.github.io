@@ -7,6 +7,13 @@
   <description>Le journal de développement de Ronin of the Black Sun, souls-like de science-fiction du studio Flexarion (Aix-en-Provence).</description>
   <language>fr-FR</language>
   <item>
+    <title>Devlog 04 — La bande-son du Soleil Noir : taiko, gong et shakuhachi</title>
+    <link>https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html</link>
+    <guid isPermaLink="true">https://studio-flexarion.github.io/devlog/bande-son-taiko-gong-shakuhachi.html</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Dans un souls-like, le son est une arme : il annonce le danger avant l&#x27;image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.</description>
+  </item>
+  <item>
     <title>Devlog 03 — Direction artistique : l&#x27;encre, l&#x27;or et le vide</title>
     <link>https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html</link>
     <guid isPermaLink="true">https://studio-flexarion.github.io/devlog/direction-artistique-encre-or-et-vide.html</guid>

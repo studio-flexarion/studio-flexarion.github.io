@@ -26,6 +26,14 @@ SOCIALS = [
     ("Discord", ""), ("itch.io", ""), ("LinkedIn", ""),
 ]
 
+
+def lecteur(pre=""):
+    return (f'<video class="video-verticale" controls playsinline preload="none" '
+            f'poster="{pre}assets/img/flexarion-bande-annonce-miniature.jpg" width="1080" height="1920">'
+            f'<source src="{pre}assets/video/flexarion-ronin-of-the-black-sun-bande-annonce.mp4" type="video/mp4">'
+            f'Bande-annonce de Ronin of the Black Sun, par le studio Flexarion.</video>')
+
+
 TEAM = [
     ("夢", "Jean Damez", "Cofondateur · Direction créative & game design",
      "Il a dessiné le premier ronin à l'encre et écrit la mythologie du Soleil Noir. Il règle aussi chaque fenêtre de parade pour que la mort soit toujours méritée.",
@@ -52,6 +60,46 @@ DAIMYOS = [
 ]
 
 POSTS = [
+    {
+        "slug": "bande-son-taiko-gong-shakuhachi",
+        "num": "04", "date": "2026-12-01",
+        "titre": "La bande-son du Soleil Noir : taiko, gong et shakuhachi",
+        "title": "La bande-son de Ronin of the Black Sun : taiko, gong et shakuhachi — Devlog 04",
+        "description": "Comment le studio Flexarion a composé la bande-son de Ronin of the Black Sun : taiko, gong, flûte shakuhachi et chocs de katana, entièrement synthétisés par du code.",
+        "chapo": "Dans un souls-like, le son est une arme : il annonce le danger avant l'image. Voici comment nous avons composé, et programmé, la musique de notre bande-annonce.",
+        "auteur": "Aymen El Mestari", "role": "Production, son & communication", "sceau": "音",
+        "image": "flexarion-torii-de-lumiere-sanctuaire.svg", "w": 1200, "h": 700,
+        "alt": "Un Torii de lumière flotte dans l'espace, baigné d'une lumière dorée, devant un ronin agenouillé",
+        "minutes": 5, "tags": ["Son", "Musique"],
+        "corps": """
+<p>Dans <em>Ronin of the Black Sun</em>, on meurt souvent. Et presque toujours parce qu'on n'a pas <strong>entendu</strong> venir le coup. Le son d'un souls-like n'est pas un décor : c'est la moitié du système de combat. Pour notre première bande-annonce, nous avons donc commencé par la musique, avant même le montage.</p>
+
+<h2>Trois instruments, trois rôles</h2>
+<div class="tableau"><table>
+  <thead><tr><th scope="col">Instrument</th><th scope="col">Ce qu'il signifie dans le jeu</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Taiko (tambour japonais)</th><td>La tension, le combat, le cœur qui s'emballe</td></tr>
+    <tr><th scope="row">Gong</th><td>Le sacré : les Torii de lumière, les grandes révélations</td></tr>
+    <tr><th scope="row">Flûte façon shakuhachi</th><td>La solitude du ronin, les moments de calme</td></tr>
+  </tbody>
+  <caption>Le vocabulaire sonore de Ronin of the Black Sun.</caption>
+</table></div>
+<p>La flûte joue dans la gamme <strong>miyako-bushi</strong> (ré, mi bémol, sol, la, si bémol), une gamme pentatonique japonaise qui sonne immédiatement « ancienne » à l'oreille occidentale. Chaque note commence un demi-ton trop bas puis glisse vers la bonne hauteur, comme le souffle d'un joueur de shakuhachi.</p>
+
+<h2>Une bande-son écrite en code</h2>
+<p>Petite équipe, petit budget : nous n'avions ni studio d'enregistrement, ni banque de sons. Toute la musique de la bande-annonce a donc été <strong>synthétisée par un programme</strong>, sans aucun échantillon. Un taiko, par exemple, c'est une onde grave dont la hauteur chute très vite (d'environ 140 à 50 Hz en quelques centièmes de seconde), plus un bref souffle pour la frappe de la baguette. Le choc de deux katanas, c'est une poignée de fréquences aiguës « inharmoniques », qui ne forment pas d'accord et s'éteignent à des vitesses différentes : c'est ce qui donne ce son métallique qui vibre.</p>
+<p>Avantage inattendu : la musique est 100 % originale, donc libre de droits, et chaque son est calé à l'image près sur le montage.</p>
+
+<h2>Le silence comme effet sonore</h2>
+<p>Le moment le plus fort de la bande-annonce est… silencieux. À l'écran « Tombé au combat », tout se coupe : il ne reste qu'un sifflement d'oreille et deux battements de cœur. Dans le jeu, nous ferons pareil : la mort ne s'accompagne pas d'une musique triste, mais d'un vide. C'est ce vide qui donne envie de se relever.</p>
+
+<h2>Regardez (et écoutez) la bande-annonce</h2>
+<div style="display:grid;place-items:center;margin:2em 0">""" + lecteur("../") + """</div>
+
+<h2>Et ensuite ?</h2>
+<p>Dans le jeu, la musique réagira au combat : plus la posture d'un Daimyō est proche de se briser, plus le taiko accélère. Pour comprendre la posture, relisez <a href="parade-posture-apesanteur-systeme-de-combat.html">notre devlog sur le système de combat</a>, ou découvrez <a href="../jeu.html#bande-annonce">la page du jeu</a>.</p>
+""",
+    },
     {
         "slug": "direction-artistique-encre-or-et-vide",
         "num": "03", "date": "2026-11-24",
@@ -228,6 +276,16 @@ def socials():
 
 ORG_ID = url("#organisation")
 GAME_ID = url("jeu.html#jeu")
+VIDEO = {
+    "@type": "VideoObject", "@id": url("jeu.html#bande-annonce"),
+    "name": "Ronin of the Black Sun — bande-annonce (studio Flexarion)",
+    "description": "Bande-annonce de Ronin of the Black Sun, le souls-like de science-fiction du studio Flexarion (Aix-en-Provence) : un ronin face au Soleil Noir et aux Daimyō du Vide.",
+    "thumbnailUrl": url("assets/img/flexarion-bande-annonce-miniature.jpg"),
+    "contentUrl": url("assets/video/flexarion-ronin-of-the-black-sun-bande-annonce.mp4"),
+    "uploadDate": "2026-12-01T09:00:00+01:00", "duration": "PT19S", "inLanguage": "fr",
+    "publisher": {"@id": ORG_ID},
+}
+
 ORGANISATION = {
     "@type": "Organization", "@id": ORG_ID, "name": "Flexarion",
     "alternateName": ["Studio Flexarion", "Flexarion Studio"],
@@ -556,8 +614,8 @@ def accueil():
   </div>
 </section>'''
     return page("index.html",
-                "Flexarion — Ronin of the Black Sun, souls-like de science-fiction",
-                "Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence, développe Ronin of the Black Sun : un souls-like de science-fiction où vous incarnez un ronin face aux Daimyō du Vide.",
+                "Flexarion · Studio de jeux vidéo à Aix-en-Provence — Ronin of the Black Sun",
+                "Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence, développe Ronin of the Black Sun, un souls-like de science-fiction où vous incarnez un ronin face aux Daimyō du Vide.",
                 corps, ld(ORGANISATION, site_ld, JEU, faq_ld))
 
 
@@ -635,6 +693,22 @@ def jeu():
       <blockquote class="citation revele"><p>Un samouraï sert son seigneur. Un ronin ne sert que sa lame.</p><cite>— Proverbe du clan Hoshino</cite></blockquote>
     </div>
     <div class="grille grille--4" style="margin-top:60px">{lex_html}</div>
+  </div>
+</section>
+
+{ENTAILLE}
+
+<section class="section" id="bande-annonce" aria-labelledby="t-video">
+  <div class="container duo">
+    <div>
+      {etiquette("映", "Bande-annonce")}
+      <h2 class="revele" id="t-video">La bande-annonce de Ronin of the Black Sun</h2>
+      {ornement()}
+      <p class="revele">Vingt secondes pour entrer dans l'univers du studio Flexarion : le Soleil Noir, les Sept Shiro, la Contre-lune et le duel en apesanteur. Musique originale au taiko, au gong et à la flûte.</p>
+      <p class="revele" style="color:var(--cendre-sourde)">Montage réalisé à partir de nos concept arts, en attendant les premières images du jeu.</p>
+      <div class="actions revele"><a class="btn" href="devlog/bande-son-taiko-gong-shakuhachi.html">Les coulisses de la bande-son <span class="fleche" aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="revele" style="display:grid;place-items:center">{lecteur()}</div>
   </div>
 </section>
 
@@ -738,7 +812,7 @@ def jeu():
     return page("jeu.html",
                 "Ronin of the Black Sun — Souls-like de samouraï du studio Flexarion",
                 "Ronin of the Black Sun, du studio Flexarion, est un action-RPG souls-like de science-fiction : incarnez un ronin, maîtrisez le katana et la parade, et affrontez les Sept Daimyō du Vide. Univers, combat, visuels.",
-                corps, ld(JEU, page_ld, faq_ld, fil(crumbs)))
+                corps, ld(JEU, page_ld, VIDEO, faq_ld, fil(crumbs)))
 
 
 # =====================================================================
